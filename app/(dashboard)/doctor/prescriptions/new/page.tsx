@@ -1,7 +1,11 @@
+'use client'
+
 import PrescriptionForm from '@/components/modules/prescriptions/PrescriptionForm'
 import { useRouter } from 'next/navigation'
 
 export default function NewPrescriptionPage() {
+  const router = useRouter()
+
   return (
     <div className="max-w-3xl mx-auto space-y-6">
       <div>
@@ -12,7 +16,7 @@ export default function NewPrescriptionPage() {
       </div>
       <PrescriptionForm
         onSuccess={(id) => {
-          // Next.js navigation on client — handled by the form internally via toast
+          router.push(`/doctor/prescriptions`)
         }}
       />
     </div>

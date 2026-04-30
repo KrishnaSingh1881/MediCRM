@@ -1,9 +1,10 @@
 'use client'
 
 import React, { useState } from 'react'
-import { format, addMinutes } from 'date-fns'
+import { format } from 'date-fns'
 import { toast } from 'sonner'
-import { Loader2 } from 'lucide-react'
+import { Loader2, User, Stethoscope, Clock, FileText, Calendar, ExternalLink, ChevronRight } from 'lucide-react'
+import Link from 'next/link'
 
 import {
   Sheet, SheetContent, SheetHeader, SheetTitle, SheetFooter,
@@ -22,7 +23,6 @@ import type { AppointmentWithDetails, AppointmentStatus } from '@/types'
 // Config
 // ─────────────────────────────────────────────────────────────────────────────
 
-// Valid forward-only transitions per REQ-APT-5
 const VALID_TRANSITIONS: Record<AppointmentStatus, AppointmentStatus[]> = {
   pending:   ['confirmed', 'cancelled'],
   confirmed: ['completed', 'no_show', 'cancelled'],
@@ -32,40 +32,36 @@ const VALID_TRANSITIONS: Record<AppointmentStatus, AppointmentStatus[]> = {
 }
 
 const STATUS_COLOUR: Record<string, string> = {
-  pending:   'bg-amber-400/10 text-amber-400 border-amber-400/20',
-  confirmed: 'bg-blue-400/10 text-blue-400 border-blue-400/20',
-  completed: 'bg-green-400/10 text-green-400 border-green-400/20',
-  cancelled: 'bg-muted text-muted-foreground border-border',
-  no_show:   'bg-destructive/10 text-destructive border-destructive/20',
+  pending:   'bg-amber-500/10 text-amber-500 border-amber-500/20',
+  confirmed: 'bg-sky-500/10 text-sky-500 border-sky-500/20',
+  completed: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
+  cancelled: 'bg-slate-500/10 text-slate-500 border-slate-500/20',
+  no_show:   'bg-rose-500/10 text-rose-500 border-rose-500/20',
 }
 
 const PRIORITY_COLOUR: Record<string, string> = {
-  normal:   'bg-muted text-muted-foreground',
-  urgent:   'bg-amber-400/10 text-amber-400',
-  critical: 'bg-destructive/10 text-destructive',
+  normal:   'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400',
+  urgent:   'bg-orange-500/10 text-orange-500 border-orange-500/20',
+  critical: 'bg-rose-500/10 text-rose-500 border-rose-500/20',
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Component
-// ─────────────────────────────────────────────────────────────calls──────────
 // ─────────────────────────────────────────────────────────────────────────────
 
-interface AppointmentDetailSheetProps {
+export default function AppointmentDetailSheet({
+  appointment, open, onOpenChange, onUpdated,
+}: {
   appointment: AppointmentWithDetails | null
   open: boolean
   onOpenChange: (open: boolean) => void
   onUpdated?: () => void
-}
-
-export default function AppointmentDetailSheet({
-  appointment, open, onOpenChange, onUpdated,
-}: AppointmentDetailSheetProps) {
+}) {
   const [status, setStatus] = useState<AppointmentStatus | ''>('')
   const [notes, setNotes] = useState('')
   const [saving, setSaving] = useState(false)
   const [rescheduleOpen, setRescheduleOpen] = useState(false)
 
-  // Reset local state when appointment changes
   React.useEffect(() => {
     if (appointment) { setStatus(''); setNotes(appointment.notes ?? '') }
   }, [appointment])
@@ -73,12 +69,14 @@ export default function AppointmentDetailSheet({
   if (!appointment) return null
 
   const allowedTransitions = VALID_TRANSITIONS[appointment.status] ?? []
+  const p = appointment.patient
+  const d = appointment.doctor
 
   const handleSave = async () => {
     if (!status && !notes) return
     setSaving(true)
     try {
-      const body: Record<string, string> = {}
+      const body: any = {}
       if (status) body.status = status
       if (notes !== appointment.notes) body.notes = notes
 
@@ -87,110 +85,165 @@ export default function AppointmentDetailSheet({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(body),
       })
-      const result = await res.json()
-      if (!res.ok) throw new Error(result.error || 'Update failed')
+      if (!res.ok) throw new Error('Update failed')
       toast.success('Appointment updated')
       onUpdated?.()
       onOpenChange(false)
-    } catch (err: unknown) {
-      toast.error(err instanceof Error ? err.message : 'Update failed')
+    } catch (err: any) {
+      toast.error(err.message)
     } finally {
       setSaving(false)
     }
   }
 
-  const p = appointment.patient
-  const d = appointment.doctor
-
   return (
     <>
       <Sheet open={open} onOpenChange={onOpenChange}>
-        <SheetContent className="w-full sm:max-w-lg overflow-y-auto">
-          <SheetHeader className="mb-5">
-            <SheetTitle>Appointment Details</SheetTitle>
+        <SheetContent className="w-full sm:max-w-lg overflow-y-auto border-l bg-card">
+          <SheetHeader className="pb-6 border-b">
+            <div className="flex items-center gap-2 text-primary mb-1">
+              <Calendar className="h-4 w-4" />
+              <span className="text-xs font-semibold uppercase tracking-wider">Appointment Overview</span>
+            </div>
+            <SheetTitle className="text-2xl font-bold tracking-tight">Details</SheetTitle>
           </SheetHeader>
 
-          {/* Status + Priority */}
-          <div className="flex gap-2 mb-5">
-            <span className={cn('inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium border capitalize', STATUS_COLOUR[appointment.status])}>
-              {appointment.status.replace('_', ' ')}
-            </span>
-            <span className={cn('inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium capitalize', PRIORITY_COLOUR[appointment.priority])}>
-              {appointment.priority}
-            </span>
-            <span className="ml-auto text-xs text-muted-foreground capitalize">
-              {appointment.type.replace('_', ' ')}
-            </span>
-          </div>
-
-          {/* Date/Time */}
-          <div className="mb-5">
-            <p className="text-lg font-semibold">
-              {format(new Date(appointment.scheduled_at), 'EEEE, dd MMMM yyyy')}
-            </p>
-            <p className="text-sm text-muted-foreground">
-              {format(new Date(appointment.scheduled_at), 'h:mm a')} – {format(new Date(appointment.end_at), 'h:mm a')}
-            </p>
-          </div>
-
-          <Separator className="my-4" />
-
-          {/* Patient */}
-          <div className="mb-4">
-            <p className="text-xs text-muted-foreground uppercase tracking-wide mb-2">Patient</p>
-            <p className="font-medium">{p?.profile?.full_name ?? '—'}</p>
-            <p className="text-sm text-muted-foreground">{p?.profile?.phone}</p>
-            {/* Emergency summary */}
-          </div>
-
-          {/* Doctor */}
-          <div className="mb-4">
-            <p className="text-xs text-muted-foreground uppercase tracking-wide mb-2">Doctor</p>
-            <p className="font-medium">Dr. {d?.profile?.full_name ?? '—'}</p>
-            <p className="text-sm text-muted-foreground">{d?.specialization}</p>
-          </div>
-
-          {appointment.reason && (
-            <div className="mb-4">
-              <p className="text-xs text-muted-foreground uppercase tracking-wide mb-1">Reason</p>
-              <p className="text-sm">{appointment.reason}</p>
-            </div>
-          )}
-
-          <Separator className="my-4" />
-
-          {/* Actions */}
-          {allowedTransitions.length > 0 && (
-            <div className="space-y-3 mb-4">
-              <div className="space-y-1.5">
-                <Label>Update Status</Label>
-                <Select value={status} onValueChange={(v) => setStatus(v as AppointmentStatus)}>
-                  <SelectTrigger><SelectValue placeholder="Select new status…" /></SelectTrigger>
-                  <SelectContent>
-                    {allowedTransitions.map((s) => (
-                      <SelectItem key={s} value={s} className="capitalize">{s.replace('_', ' ')}</SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
+          <div className="py-6 space-y-8">
+            {/* Status & Priority Row */}
+            <div className="flex items-center justify-between">
+              <div className="flex gap-2">
+                <Badge variant="outline" className={cn("px-3 py-1 font-medium capitalize border", STATUS_COLOUR[appointment.status])}>
+                  {appointment.status.replace('_', ' ')}
+                </Badge>
+                {appointment.priority !== 'normal' && (
+                  <Badge variant="outline" className={cn("px-3 py-1 font-medium capitalize border", PRIORITY_COLOUR[appointment.priority])}>
+                    {appointment.priority}
+                  </Badge>
+                )}
               </div>
-              <div className="space-y-1.5">
-                <Label>Notes</Label>
-                <Textarea rows={3} value={notes} onChange={(e) => setNotes(e.target.value)} />
+              <div className="text-xs font-medium text-muted-foreground bg-muted px-2 py-1 rounded capitalize">
+                {appointment.type.replace('_', ' ')}
               </div>
             </div>
-          )}
 
-          {(appointment.status === 'pending' || appointment.status === 'confirmed') && (
-            <Button variant="outline" size="sm" className="w-full mb-3" onClick={() => setRescheduleOpen(true)}>
-              Reschedule
-            </Button>
-          )}
+            {/* Time Section */}
+            <div className="flex items-start gap-4 p-4 rounded-xl bg-muted/30 border border-border/50">
+              <div className="p-2 rounded-lg bg-primary/10 text-primary mt-1">
+                <Clock className="h-5 w-5" />
+              </div>
+              <div className="space-y-1">
+                <p className="text-lg font-bold leading-none">
+                  {format(new Date(appointment.scheduled_at), 'EEEE, dd MMM yyyy')}
+                </p>
+                <p className="text-sm text-muted-foreground flex items-center gap-1.5 font-medium">
+                  {format(new Date(appointment.scheduled_at), 'hh:mm a')} – {format(new Date(appointment.end_at), 'hh:mm a')}
+                  <span className="text-xs font-normal opacity-70">(30 mins)</span>
+                </p>
+              </div>
+            </div>
 
-          <SheetFooter>
+            {/* People Section */}
+            <div className="grid grid-cols-1 gap-6">
+              {/* Patient Card */}
+              <div className="space-y-3">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-muted-foreground">
+                    <User className="h-3 w-3" />
+                    Patient Information
+                  </div>
+                  <Link 
+                    href={`/doctor/patients/${p?.id}`} 
+                    className="text-xs font-semibold text-primary hover:underline flex items-center gap-1"
+                    onClick={() => onOpenChange(false)}
+                  >
+                    View Profile <ExternalLink className="h-3 w-3" />
+                  </Link>
+                </div>
+                <div className="p-4 rounded-xl border bg-card shadow-sm hover:shadow-md transition-shadow">
+                  <p className="font-bold text-base">{p?.profile?.full_name ?? '—'}</p>
+                  <p className="text-sm text-muted-foreground mt-0.5">{p?.profile?.phone ?? 'No phone'}</p>
+                  <p className="text-xs text-muted-foreground italic mt-2 opacity-80">Patient ID: {p?.id.split('-')[0]}...</p>
+                </div>
+              </div>
+
+              {/* Doctor Card */}
+              <div className="space-y-3">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-muted-foreground">
+                  <Stethoscope className="h-3 w-3" />
+                  Assigned Doctor
+                </div>
+                <div className="p-4 rounded-xl border bg-card shadow-sm">
+                  <p className="font-bold text-base">Dr. {d?.profile?.full_name ?? '—'}</p>
+                  <p className="text-sm text-primary font-medium mt-0.5">{d?.specialization ?? 'General'}</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Reason Section */}
+            {appointment.reason && (
+              <div className="space-y-3 p-4 rounded-xl border bg-sky-500/5 border-sky-500/10">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
+                  <FileText className="h-3 w-3" />
+                  Clinical Reason
+                </div>
+                <p className="text-sm leading-relaxed">{appointment.reason}</p>
+              </div>
+            )}
+
+            <Separator />
+
+            {/* Actions / Update Section */}
             {allowedTransitions.length > 0 && (
-              <Button onClick={handleSave} disabled={saving || (!status && notes === appointment.notes)} className="w-full">
-                {saving && <Loader2 className="h-4 w-4 animate-spin mr-2" />}
-                Save Changes
+              <div className="space-y-5">
+                <div className="space-y-2">
+                  <Label className="text-xs font-bold uppercase text-muted-foreground">Update Status</Label>
+                  <Select value={status} onValueChange={(v) => setStatus(v as AppointmentStatus)}>
+                    <SelectTrigger className="h-11 rounded-lg">
+                      <SelectValue placeholder="Move to next stage..." />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {allowedTransitions.map((s) => (
+                        <SelectItem key={s} value={s} className="capitalize py-3">
+                          {s.replace('_', ' ')}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
+                
+                <div className="space-y-2">
+                  <Label className="text-xs font-bold uppercase text-muted-foreground">Internal Notes</Label>
+                  <Textarea 
+                    rows={4} 
+                    placeholder="Add clinical notes or observations..."
+                    className="rounded-xl resize-none"
+                    value={notes} 
+                    onChange={(e) => setNotes(e.target.value)} 
+                  />
+                </div>
+              </div>
+            )}
+
+            {/* Secondary Actions */}
+            {(appointment.status === 'pending' || appointment.status === 'confirmed') && (
+              <Button 
+                variant="outline" 
+                className="w-full h-11 rounded-xl gap-2 hover:bg-muted" 
+                onClick={() => setRescheduleOpen(true)}
+              >
+                Reschedule Appointment <ChevronRight className="h-4 w-4" />
+              </Button>
+            )}
+          </div>
+
+          <SheetFooter className="mt-8">
+            {allowedTransitions.length > 0 && (
+              <Button 
+                onClick={handleSave} 
+                disabled={saving || (!status && notes === appointment.notes)} 
+                className="w-full h-12 text-base font-bold rounded-xl shadow-lg shadow-primary/20 transition-all active:scale-[0.98]"
+              >
+                {saving ? <Loader2 className="h-5 w-5 animate-spin" /> : 'Save Changes'}
               </Button>
             )}
           </SheetFooter>
@@ -201,7 +254,11 @@ export default function AppointmentDetailSheet({
         open={rescheduleOpen}
         onOpenChange={setRescheduleOpen}
         appointment={appointment}
-        onSuccess={() => { setRescheduleOpen(false); onUpdated?.(); onOpenChange(false) }}
+        onSuccess={() => { 
+          setRescheduleOpen(false)
+          onUpdated?.()
+          onOpenChange(false) 
+        }}
       />
     </>
   )

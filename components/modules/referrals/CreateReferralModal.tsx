@@ -52,6 +52,11 @@ export default function CreateReferralModal({ open, onOpenChange, defaultPatient
     defaultValues: { patient_id: defaultPatientId ?? '' },
   })
 
+  // Sync prop → state whenever parent resolves doctorId after modal has already mounted
+  useEffect(() => {
+    if (referringDoctorId) setSelfDoctorId(referringDoctorId)
+  }, [referringDoctorId])
+
   useEffect(() => {
     if (!open) return
     supabase.from('doctors').select('*, profile:profiles(*)').eq('is_active', true)

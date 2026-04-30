@@ -17,5 +17,5 @@ export default function DoctorAppointmentsPage() {
 
   if (!doctorId) return <div className="py-10 text-center text-muted-foreground text-sm animate-pulse">Loading appointments…</div>
 
-  return <AppointmentsListPage doctorId={doctorId} canCreate={false} />
+  return <AppointmentsListPage doctorId={doctorId} canCreate={true} />
 }
