@@ -7,9 +7,14 @@ import { z } from 'zod'
 import { useForm } from 'react-hook-form'
 import { toast } from 'sonner'
 import { Loader2, Eye, EyeOff, Stethoscope } from 'lucide-react'
+import { motion } from 'framer-motion'
 
+import { BackgroundPaths } from '@/components/ui/background-paths'
+import { GlowCard } from '@/components/ui/glow-card'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
+
+const TB = { rose: '#f43f5e', violet: '#a78bfa', blush: '#f9a8c9', sky: '#7dd3fc' }
 
 // ---------------------------------------------------------------------------
 // Validation schema
@@ -100,158 +105,145 @@ export default function DoctorSignupPage() {
   const errStyle   = { color: '#C76668' }
 
   return (
-    <main
-      className="min-h-screen flex items-center justify-center px-4 py-10"
-      style={{ backgroundColor: 'var(--deep-night)' }}
-    >
-      <div
-        className="w-full max-w-lg rounded-2xl p-8 shadow-2xl"
-        style={{ backgroundColor: '#162147' }}
+    <main className="relative min-h-screen flex items-center justify-center px-4 py-10 overflow-hidden">
+      <div className="absolute inset-0 -z-10 bg-gradient-to-br from-[#0b0f1a] via-[#0d1424] to-[#0f0b1e]" />
+      <div className="absolute inset-0 -z-10 opacity-30 pointer-events-none">
+        <BackgroundPaths title="" />
+      </div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 32 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, type: 'spring', stiffness: 180, damping: 24 }}
+        className="w-full max-w-lg"
+      >
+      <GlowCard glowColor="violet" customSize className="w-full p-8"
+        style={{ background: 'rgba(13,20,36,0.80)', backdropFilter: 'blur(24px)', WebkitBackdropFilter: 'blur(24px)' } as React.CSSProperties}
       >
         {/* Header */}
         <div className="flex flex-col items-center mb-6">
           <div
-            className="w-12 h-12 rounded-full flex items-center justify-center mb-3"
-            style={{ backgroundColor: 'rgba(224,158,128,0.15)' }}
+            className="w-12 h-12 rounded-2xl flex items-center justify-center mb-3"
+            style={{ background: `linear-gradient(135deg, ${TB.rose}, ${TB.violet})` }}
           >
-            <Stethoscope className="h-6 w-6" style={{ color: '#E09E80' }} />
+            <Stethoscope className="h-6 w-6 text-white" />
           </div>
-          <h1
-            className="text-2xl font-bold tracking-tight"
-            style={{ fontFamily: 'var(--font-playfair), serif', color: '#F3F4D7' }}
-          >
-            Doctor Registration
-          </h1>
-          <p className="text-sm mt-1" style={{ color: 'rgba(243,244,215,0.55)' }}>
-            Join MediCRM as a healthcare provider
-          </p>
+          <h1 className="text-2xl font-bold tracking-tight text-slate-100" style={{ fontFamily: "'Sora', 'DM Sans', sans-serif" }}>Doctor Registration</h1>
+          <p className="text-sm mt-1 text-slate-400" style={{ fontFamily: "'DM Sans', sans-serif" }}>Join MediCRM as a healthcare provider</p>
         </div>
 
         <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-4">
-          {/* Full Name */}
           <div className="space-y-1.5">
-            <Label htmlFor="full_name" style={fieldStyle}>Full Name</Label>
+            <Label htmlFor="full_name" className="text-slate-300 text-sm">Full Name</Label>
             <Input id="full_name" placeholder="Dr. Jane Smith" disabled={isLoading}
+              className="bg-white/5 border-white/10 text-slate-100 placeholder:text-slate-500"
               {...register('full_name', { required: true })} />
-            {errors.full_name && <p style={errStyle} className="text-xs" role="alert">{errors.full_name.message}</p>}
+            {errors.full_name && <p className="text-xs text-rose-400" role="alert">{errors.full_name.message}</p>}
           </div>
 
-          {/* Email + Phone */}
           <div className="grid grid-cols-2 gap-3">
             <div className="space-y-1.5">
-              <Label htmlFor="email" style={fieldStyle}>Email</Label>
+              <Label htmlFor="email" className="text-slate-300 text-sm">Email</Label>
               <Input id="email" type="email" placeholder="doctor@example.com" disabled={isLoading}
+                className="bg-white/5 border-white/10 text-slate-100 placeholder:text-slate-500"
                 {...register('email', { required: true })} />
-              {errors.email && <p style={errStyle} className="text-xs" role="alert">{errors.email.message}</p>}
+              {errors.email && <p className="text-xs text-rose-400" role="alert">{errors.email.message}</p>}
             </div>
             <div className="space-y-1.5">
-              <Label htmlFor="phone" style={fieldStyle}>Phone</Label>
+              <Label htmlFor="phone" className="text-slate-300 text-sm">Phone</Label>
               <Input id="phone" type="tel" placeholder="+91 98765 43210" disabled={isLoading}
+                className="bg-white/5 border-white/10 text-slate-100 placeholder:text-slate-500"
                 {...register('phone', { required: true })} />
-              {errors.phone && <p style={errStyle} className="text-xs" role="alert">{errors.phone.message}</p>}
+              {errors.phone && <p className="text-xs text-rose-400" role="alert">{errors.phone.message}</p>}
             </div>
           </div>
 
-          {/* Specialization */}
           <div className="space-y-1.5">
-            <Label htmlFor="specialization" style={fieldStyle}>Specialization</Label>
-            <select
-              id="specialization"
-              disabled={isLoading}
-              className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-ring"
-              style={{ backgroundColor: 'rgba(255,255,255,0.05)', color: '#F3F4D7', borderColor: 'rgba(255,255,255,0.12)' }}
-              {...register('specialization', { required: true })}
-            >
-              <option value="">Select specialization…</option>
-              {SPECIALIZATIONS.map(s => <option key={s} value={s}>{s}</option>)}
+            <Label htmlFor="specialization" className="text-slate-300 text-sm">Specialization</Label>
+            <select id="specialization" disabled={isLoading}
+              className="w-full rounded-xl border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-violet-400/40 text-slate-100"
+              style={{ backgroundColor: 'rgba(255,255,255,0.06)', borderColor: 'rgba(255,255,255,0.10)' }}
+              {...register('specialization', { required: true })}>
+              <option value="" style={{ background: '#0d1424' }}>Select specialization…</option>
+              {SPECIALIZATIONS.map(s => <option key={s} value={s} style={{ background: '#0d1424' }}>{s}</option>)}
             </select>
-            {errors.specialization && <p style={errStyle} className="text-xs" role="alert">{errors.specialization.message}</p>}
+            {errors.specialization && <p className="text-xs text-rose-400" role="alert">{errors.specialization.message}</p>}
           </div>
 
-          {/* Qualification */}
           <div className="space-y-1.5">
-            <Label htmlFor="qualification" style={fieldStyle}>Qualification</Label>
+            <Label htmlFor="qualification" className="text-slate-300 text-sm">Qualification</Label>
             <Input id="qualification" placeholder="MBBS, MD (Cardiology)" disabled={isLoading}
+              className="bg-white/5 border-white/10 text-slate-100 placeholder:text-slate-500"
               {...register('qualification', { required: true })} />
-            {errors.qualification && <p style={errStyle} className="text-xs" role="alert">{errors.qualification.message}</p>}
+            {errors.qualification && <p className="text-xs text-rose-400" role="alert">{errors.qualification.message}</p>}
           </div>
 
-          {/* Experience + Fee */}
           <div className="grid grid-cols-2 gap-3">
             <div className="space-y-1.5">
-              <Label htmlFor="experience_years" style={fieldStyle}>Experience (years)</Label>
+              <Label htmlFor="experience_years" className="text-slate-300 text-sm">Experience (yrs)</Label>
               <Input id="experience_years" type="number" min={0} max={60} placeholder="5" disabled={isLoading}
+                className="bg-white/5 border-white/10 text-slate-100"
                 {...register('experience_years', { required: true, valueAsNumber: true })} />
-              {errors.experience_years && <p style={errStyle} className="text-xs" role="alert">{errors.experience_years.message}</p>}
+              {errors.experience_years && <p className="text-xs text-rose-400" role="alert">{errors.experience_years.message}</p>}
             </div>
             <div className="space-y-1.5">
-              <Label htmlFor="consultation_fee" style={fieldStyle}>Consultation Fee (₹)</Label>
+              <Label htmlFor="consultation_fee" className="text-slate-300 text-sm">Consult Fee (₹)</Label>
               <Input id="consultation_fee" type="number" min={1} placeholder="500" disabled={isLoading}
+                className="bg-white/5 border-white/10 text-slate-100"
                 {...register('consultation_fee', { required: true, valueAsNumber: true })} />
-              {errors.consultation_fee && <p style={errStyle} className="text-xs" role="alert">{errors.consultation_fee.message}</p>}
+              {errors.consultation_fee && <p className="text-xs text-rose-400" role="alert">{errors.consultation_fee.message}</p>}
             </div>
           </div>
 
-          {/* Password */}
           <div className="space-y-1.5">
-            <Label htmlFor="password" style={fieldStyle}>Password</Label>
+            <Label htmlFor="password" className="text-slate-300 text-sm">Password</Label>
             <div className="relative">
               <Input id="password" type={showPwd ? 'text' : 'password'} placeholder="Min 8 characters"
-                disabled={isLoading} className="pr-10"
+                disabled={isLoading} className="pr-10 bg-white/5 border-white/10 text-slate-100 placeholder:text-slate-500"
                 {...register('password', { required: true })} />
               <button type="button" onClick={() => setShowPwd(v => !v)}
-                className="absolute right-3 top-1/2 -translate-y-1/2 opacity-60 hover:opacity-100"
-                style={{ color: '#F3F4D7' }} aria-label="Toggle password">
+                className="absolute right-3 top-1/2 -translate-y-1/2 opacity-60 hover:opacity-100 text-slate-300"
+                aria-label="Toggle password">
                 {showPwd ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
               </button>
             </div>
-            {errors.password && <p style={errStyle} className="text-xs" role="alert">{errors.password.message}</p>}
+            {errors.password && <p className="text-xs text-rose-400" role="alert">{errors.password.message}</p>}
           </div>
 
-          {/* Confirm Password */}
           <div className="space-y-1.5">
-            <Label htmlFor="confirmPassword" style={fieldStyle}>Confirm Password</Label>
+            <Label htmlFor="confirmPassword" className="text-slate-300 text-sm">Confirm Password</Label>
             <div className="relative">
               <Input id="confirmPassword" type={showConfirm ? 'text' : 'password'} placeholder="••••••••"
-                disabled={isLoading} className="pr-10"
+                disabled={isLoading} className="pr-10 bg-white/5 border-white/10 text-slate-100 placeholder:text-slate-500"
                 {...register('confirmPassword', { required: true })} />
               <button type="button" onClick={() => setShowConfirm(v => !v)}
-                className="absolute right-3 top-1/2 -translate-y-1/2 opacity-60 hover:opacity-100"
-                style={{ color: '#F3F4D7' }} aria-label="Toggle confirm password">
+                className="absolute right-3 top-1/2 -translate-y-1/2 opacity-60 hover:opacity-100 text-slate-300"
+                aria-label="Toggle confirm password">
                 {showConfirm ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
               </button>
             </div>
-            {errors.confirmPassword && <p style={errStyle} className="text-xs" role="alert">{errors.confirmPassword.message}</p>}
+            {errors.confirmPassword && <p className="text-xs text-rose-400" role="alert">{errors.confirmPassword.message}</p>}
           </div>
 
-          {/* Note */}
-          <p className="text-xs rounded-lg px-3 py-2"
-            style={{ color: 'rgba(243,244,215,0.5)', backgroundColor: 'rgba(255,255,255,0.04)' }}>
-            ℹ️ Your account will be created as <strong>inactive</strong>. An admin must activate it
-            before you can log in and see patients.
+          <p className="text-xs rounded-xl px-3 py-2 text-slate-400 bg-white/5 border border-white/5">
+            ℹ️ Your account will be created as <strong className="text-slate-200">inactive</strong>. An admin must activate it before you can log in and see patients.
           </p>
 
-          {/* Submit */}
           <button type="submit" disabled={isLoading} id="doctor-signup-submit"
-            className="w-full py-2.5 px-4 rounded-lg font-semibold text-sm transition-opacity flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed"
-            style={{ backgroundColor: '#E09E80', color: '#030029' }}>
-            {isLoading ? (
-              <><Loader2 className="h-4 w-4 animate-spin" /><span>Submitting…</span></>
-            ) : 'Register as Doctor'}
+            className="w-full py-2.5 px-4 rounded-xl font-semibold text-sm transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/40"
+            style={{ background: `linear-gradient(135deg, ${TB.rose}, ${TB.violet})`, fontFamily: "'Sora', sans-serif" }}>
+            {isLoading ? (<><Loader2 className="h-4 w-4 animate-spin" /><span>Submitting…</span></>) : 'Register as Doctor'}
           </button>
 
-          <p className="text-center text-sm" style={{ color: 'rgba(243,244,215,0.6)' }}>
+          <p className="text-center text-sm text-slate-400" style={{ fontFamily: "'DM Sans', sans-serif" }}>
             Already registered?{' '}
-            <Link href="/login" className="font-semibold hover:underline" style={{ color: '#E09E80' }}>
-              Sign in
-            </Link>
+            <Link href="/login" className="font-semibold hover:underline" style={{ color: TB.blush }}>Sign in</Link>
             {' · '}
-            <Link href="/signup" className="font-semibold hover:underline" style={{ color: '#E09E80' }}>
-              Patient signup
-            </Link>
+            <Link href="/signup" className="font-semibold hover:underline" style={{ color: TB.sky }}>Patient signup</Link>
           </p>
         </form>
-      </div>
+      </GlowCard>
+      </motion.div>
     </main>
   )
 }
