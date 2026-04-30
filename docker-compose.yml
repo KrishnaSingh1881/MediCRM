@@ -1,0 +1,34 @@
+# =============================================================================
+# MediCRM — Docker Compose (Local Development Services)
+# =============================================================================
+# Start everything with: docker compose up -d
+# Stop with:             docker compose down
+# =============================================================================
+
+services:
+
+  # ─── Mailpit: local email server ───────────────────────────────────────────
+  # Catches all outbound emails — no mail is actually delivered externally.
+  # SMTP inbox : localhost:1025  (your app sends here)
+  # Web UI     : http://localhost:8025  (read captured emails here)
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: medicrm_mailpit
+    restart: unless-stopped
+    ports:
+      - "1025:1025"   # SMTP
+      - "8025:8025"   # HTTP web UI
+    environment:
+      MP_MAX_MESSAGES: 500          # keep last 500 emails
+      MP_SMTP_AUTH_ACCEPT_ANY: 1    # accept any credentials (dev-friendly)
+      MP_SMTP_AUTH_ALLOW_INSECURE: 1
+    volumes:
+      - mailpit_data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8025/api/v1/info"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  mailpit_data:

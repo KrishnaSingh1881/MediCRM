@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Twilight Blossom Color Palette (hex) */
+    --deep-night: #030029;
+    --navy: #162147;
+    --cream: #F3F4D7;
+    --peach: #E09E80;
+    --rose: #C76668;
+
+    /*
+     * Twilight Blossom Color Palette (HSL — for shadcn/ui semantic variables)
+     * #030029 → deep-night  → 243 100%  8%
+     * #162147 → navy        → 222  52% 18%
+     * #F3F4D7 → cream       →  62  62% 90%
+     * #E09E80 → peach       →  21  60% 69%
+     * #C76668 → rose        → 359  42% 59%
+     *
+     * This app uses the Twilight Blossom dark theme as the default.
+     * All shadcn/ui semantic variables are mapped to the dark palette here
+     * so the theme applies without requiring a .dark class on <html>.
+     */
+
+    /* shadcn/ui semantic variables — Twilight Blossom dark theme (default) */
+    --background: 243 100% 8%;         /* deep-night — main page background */
+    --foreground: 62 62% 90%;          /* cream — primary text */
+    --card: 222 52% 18%;               /* navy — card backgrounds */
+    --card-foreground: 62 62% 90%;     /* cream — text on cards */
+    --popover: 222 52% 18%;            /* navy — popover backgrounds */
+    --popover-foreground: 62 62% 90%;  /* cream — text on popovers */
+    --primary: 21 60% 69%;             /* peach — primary buttons/accents */
+    --primary-foreground: 243 100% 8%; /* deep-night — text on primary elements */
+    --secondary: 222 52% 25%;          /* slightly lighter navy */
+    --secondary-foreground: 62 62% 90%; /* cream */
+    --muted: 222 40% 14%;              /* dark muted tone between deep-night and navy */
+    --muted-foreground: 62 20% 65%;    /* muted cream */
+    --accent: 21 60% 69%;              /* peach — accent */
+    --accent-foreground: 243 100% 8%;  /* deep-night — text on accent */
+    --destructive: 359 42% 59%;        /* rose — destructive actions */
+    --destructive-foreground: 62 62% 90%; /* cream — text on destructive */
+    --border: 222 40% 28%;             /* subtle navy border */
+    --input: 222 40% 22%;              /* slightly lighter than background for inputs */
+    --ring: 21 60% 69%;                /* peach — focus ring */
+    --radius: 0.625rem;
+    --chart-1: 21 60% 69%;             /* peach */
+    --chart-2: 62 62% 90%;             /* cream */
+    --chart-3: 359 42% 59%;            /* rose */
+    --chart-4: 222 52% 40%;            /* lighter navy */
+    --chart-5: 243 60% 30%;            /* mid deep-night */
+    --sidebar: 222 52% 18%;            /* navy sidebar */
+    --sidebar-foreground: 62 62% 90%;  /* cream */
+    --sidebar-primary: 21 60% 69%;     /* peach */
+    --sidebar-primary-foreground: 243 100% 8%;
+    --sidebar-accent: 222 40% 22%;     /* muted navy */
+    --sidebar-accent-foreground: 62 62% 90%; /* cream */
+    --sidebar-border: 222 40% 28%;
+    --sidebar-ring: 21 60% 69%;        /* peach */
+  }
+
+  /* .dark mirrors :root since this is a dark-first app.
+     Kept for compatibility with any dark: Tailwind utilities. */
+  .dark {
+    --background: 243 100% 8%;
+    --foreground: 62 62% 90%;
+    --card: 222 52% 18%;
+    --card-foreground: 62 62% 90%;
+    --popover: 222 52% 18%;
+    --popover-foreground: 62 62% 90%;
+    --primary: 21 60% 69%;
+    --primary-foreground: 243 100% 8%;
+    --secondary: 222 52% 25%;
+    --secondary-foreground: 62 62% 90%;
+    --muted: 222 40% 14%;
+    --muted-foreground: 62 20% 65%;
+    --accent: 21 60% 69%;
+    --accent-foreground: 243 100% 8%;
+    --destructive: 359 42% 59%;
+    --destructive-foreground: 62 62% 90%;
+    --border: 222 40% 28%;
+    --input: 222 40% 22%;
+    --ring: 21 60% 69%;
+    --chart-1: 21 60% 69%;
+    --chart-2: 62 62% 90%;
+    --chart-3: 359 42% 59%;
+    --chart-4: 222 52% 40%;
+    --chart-5: 243 60% 30%;
+    --sidebar: 222 52% 18%;
+    --sidebar-foreground: 62 62% 90%;
+    --sidebar-primary: 21 60% 69%;
+    --sidebar-primary-foreground: 243 100% 8%;
+    --sidebar-accent: 222 40% 22%;
+    --sidebar-accent-foreground: 62 62% 90%;
+    --sidebar-border: 222 40% 28%;
+    --sidebar-ring: 21 60% 69%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-dm-sans), sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-playfair), serif;
+  }
+}

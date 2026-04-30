@@ -1,0 +1,3940 @@
+{
+  "nodes": [
+    {
+      "id": "tailwind_config_ts",
+      "label": "tailwind.config.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/tailwind.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "postcss_config_mjs",
+      "label": "postcss.config.mjs",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/postcss.config.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "next_env_d_ts",
+      "label": "next-env.d.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/next-env.d.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "next_config_ts",
+      "label": "next.config.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/next.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "types_index_ts",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/types/index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "types_database_types_ts",
+      "label": "database.types.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/types/database.types.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_notifications_ts",
+      "label": "notifications.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/lib/notifications.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_constants_ts",
+      "label": "constants.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/lib/constants.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_utils_ts",
+      "label": "utils.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/lib/utils.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "utils_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/lib/utils.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "lib_supabase_server_ts",
+      "label": "server.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/server.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "server_createsupabaseserverclient",
+      "label": "createSupabaseServerClient()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/server.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "server_createserviceroleclient",
+      "label": "createServiceRoleClient()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/server.ts",
+      "source_location": "L53"
+    },
+    {
+      "id": "lib_supabase_client_ts",
+      "label": "client.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/client.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_layout_tsx",
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/layout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "layout_rootlayout",
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/layout.tsx",
+      "source_location": "L24"
+    },
+    {
+      "id": "app_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_home",
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_layout_tsx",
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/layout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "layout_dashboardlayout",
+      "label": "DashboardLayout()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/layout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_admindashboardpage",
+      "label": "AdminDashboardPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_billing_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/billing/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminbillingpage",
+      "label": "AdminBillingPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/billing/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_billing_id_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/billing/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminbilldetailpage",
+      "label": "AdminBillDetailPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/billing/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_referrals_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/referrals/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminreferralspage",
+      "label": "AdminReferralsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/referrals/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_notifications_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/notifications/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminnotificationspage",
+      "label": "AdminNotificationsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/notifications/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_follow_ups_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/follow-ups/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminfollowupspage",
+      "label": "AdminFollowUpsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/follow-ups/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_patients_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/patients/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminpatientspage",
+      "label": "AdminPatientsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/patients/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_patients_id_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/patients/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminpatientprofilepage",
+      "label": "AdminPatientProfilePage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/patients/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_feedback_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/feedback/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminfeedbackpage",
+      "label": "AdminFeedbackPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/feedback/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_analytics_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/analytics/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminanalyticspage",
+      "label": "AdminAnalyticsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/analytics/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_audit_log_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/audit-log/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminauditlogpage",
+      "label": "AdminAuditLogPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/audit-log/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_doctors_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/doctors/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_admindoctorspage",
+      "label": "AdminDoctorsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/doctors/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_doctors_id_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/doctors/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_admindoctorprofilepage",
+      "label": "AdminDoctorProfilePage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/doctors/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_admin_appointments_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/appointments/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_adminappointmentspage",
+      "label": "AdminAppointmentsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/appointments/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_patient_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_patientdashboardpage",
+      "label": "PatientDashboardPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_patient_billing_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/billing/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_patientbillingpage",
+      "label": "PatientBillingPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/billing/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_patient_prescriptions_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/prescriptions/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_patientprescriptionspage",
+      "label": "PatientPrescriptionsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/prescriptions/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_patient_records_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/records/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_patientrecordspage",
+      "label": "PatientRecordsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/records/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_patient_appointments_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/appointments/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_patientappointmentspage",
+      "label": "PatientAppointmentsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/appointments/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_doctor_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_doctordashboardpage",
+      "label": "DoctorDashboardPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_doctor_prescriptions_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/prescriptions/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_doctorprescriptionspage",
+      "label": "DoctorPrescriptionsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/prescriptions/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_doctor_prescriptions_id_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/prescriptions/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_doctorprescriptiondetailpage",
+      "label": "DoctorPrescriptionDetailPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/prescriptions/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_doctor_prescriptions_new_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/prescriptions/new/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_doctornewprescriptionpage",
+      "label": "DoctorNewPrescriptionPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/prescriptions/new/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_doctor_referrals_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/referrals/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_doctorreferralspage",
+      "label": "DoctorReferralsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/referrals/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_doctor_follow_ups_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/follow-ups/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_doctorfollowupspage",
+      "label": "DoctorFollowUpsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/follow-ups/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_doctor_patients_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/patients/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_doctorpatientspage",
+      "label": "DoctorPatientsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/patients/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_doctor_patients_id_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/patients/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_doctorpatientprofilepage",
+      "label": "DoctorPatientProfilePage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/patients/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_doctor_appointments_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/appointments/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_doctorappointmentspage",
+      "label": "DoctorAppointmentsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/appointments/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_receptionist_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_receptionistdashboardpage",
+      "label": "ReceptionistDashboardPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_receptionist_billing_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/billing/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_receptionistbillingpage",
+      "label": "ReceptionistBillingPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/billing/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_receptionist_billing_id_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/billing/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_receptionistbilldetailpage",
+      "label": "ReceptionistBillDetailPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/billing/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_receptionist_patients_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/patients/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_receptionistpatientspage",
+      "label": "ReceptionistPatientsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/patients/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_receptionist_patients_id_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/patients/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_receptionistpatientprofilepage",
+      "label": "ReceptionistPatientProfilePage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/patients/[id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_dashboard_receptionist_appointments_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/appointments/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_receptionistappointmentspage",
+      "label": "ReceptionistAppointmentsPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/appointments/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_auth_login_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_onsubmit",
+      "label": "onSubmit()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L41"
+    },
+    {
+      "id": "app_api_billing_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_billing_id_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/[id]/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_patch",
+      "label": "PATCH()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/[id]/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_billing_id_pdf_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/[id]/pdf/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/[id]/pdf/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_admin_create_user_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/admin/create-user/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/admin/create-user/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_payments_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/payments/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/payments/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_prescriptions_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/prescriptions/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/prescriptions/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_prescriptions_id_pdf_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/prescriptions/[id]/pdf/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/prescriptions/[id]/pdf/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_cron_follow_up_reminders_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/cron/follow-up-reminders/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/cron/follow-up-reminders/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_cron_appointment_reminders_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/cron/appointment-reminders/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_get",
+      "label": "GET()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/cron/appointment-reminders/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_appointments_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/appointments/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_post",
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/appointments/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_api_appointments_id_route_ts",
+      "label": "route.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/appointments/[id]/route.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "route_patch",
+      "label": "PATCH()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/api/appointments/[id]/route.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "app_feedback_appointment_id_page_tsx",
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/feedback/[appointment_id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "page_feedbackpage",
+      "label": "FeedbackPage()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/app/feedback/[appointment_id]/page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "hooks_userole_ts",
+      "label": "useRole.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/hooks/useRole.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "userole_userole",
+      "label": "useRole()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/hooks/useRole.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "hooks_useuser_ts",
+      "label": "useUser.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/hooks/useUser.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "useuser_useuser",
+      "label": "useUser()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/hooks/useUser.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "hooks_userealtimetable_ts",
+      "label": "useRealtimeTable.ts",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/hooks/useRealtimeTable.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "userealtimetable_userealtimetable",
+      "label": "useRealtimeTable()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/hooks/useRealtimeTable.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_billing_recordpaymentmodal_tsx",
+      "label": "RecordPaymentModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/RecordPaymentModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "recordpaymentmodal_recordpaymentmodal",
+      "label": "RecordPaymentModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/RecordPaymentModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_billing_billitemrow_tsx",
+      "label": "BillItemRow.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/BillItemRow.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "billitemrow_billitemrow",
+      "label": "BillItemRow()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/BillItemRow.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_billing_invoicepdf_tsx",
+      "label": "InvoicePDF.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/InvoicePDF.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "invoicepdf_invoicepdf",
+      "label": "InvoicePDF()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/InvoicePDF.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_billing_createbillmodal_tsx",
+      "label": "CreateBillModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/CreateBillModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "createbillmodal_createbillmodal",
+      "label": "CreateBillModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/CreateBillModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_prescriptions_prescriptionform_tsx",
+      "label": "PrescriptionForm.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/prescriptions/PrescriptionForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "prescriptionform_prescriptionform",
+      "label": "PrescriptionForm()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/prescriptions/PrescriptionForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_prescriptions_prescriptionpdf_tsx",
+      "label": "PrescriptionPDF.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/prescriptions/PrescriptionPDF.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "prescriptionpdf_prescriptionpdf",
+      "label": "PrescriptionPDF()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/prescriptions/PrescriptionPDF.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_prescriptions_medicinerow_tsx",
+      "label": "MedicineRow.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/prescriptions/MedicineRow.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "medicinerow_medicinerow",
+      "label": "MedicineRow()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/prescriptions/MedicineRow.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_referrals_createreferralmodal_tsx",
+      "label": "CreateReferralModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/referrals/CreateReferralModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "createreferralmodal_createreferralmodal",
+      "label": "CreateReferralModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/referrals/CreateReferralModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_follow_ups_createfollowupmodal_tsx",
+      "label": "CreateFollowUpModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/follow-ups/CreateFollowUpModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "createfollowupmodal_createfollowupmodal",
+      "label": "CreateFollowUpModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/follow-ups/CreateFollowUpModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_audit_diffmodal_tsx",
+      "label": "DiffModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/audit/DiffModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "diffmodal_diffmodal",
+      "label": "DiffModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/audit/DiffModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_patients_registerpatientmodal_tsx",
+      "label": "RegisterPatientModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/patients/RegisterPatientModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "registerpatientmodal_registerpatientmodal",
+      "label": "RegisterPatientModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/patients/RegisterPatientModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_patients_emergencyprofilemodal_tsx",
+      "label": "EmergencyProfileModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/patients/EmergencyProfileModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "emergencyprofilemodal_emergencyprofilemodal",
+      "label": "EmergencyProfileModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/patients/EmergencyProfileModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_patients_patientprofiletabs_tsx",
+      "label": "PatientProfileTabs.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/patients/PatientProfileTabs.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "patientprofiletabs_patientprofiletabs",
+      "label": "PatientProfileTabs()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/patients/PatientProfileTabs.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_medical_records_addrecordmodal_tsx",
+      "label": "AddRecordModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/medical-records/AddRecordModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "addrecordmodal_addrecordmodal",
+      "label": "AddRecordModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/medical-records/AddRecordModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_feedback_feedbackform_tsx",
+      "label": "FeedbackForm.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/feedback/FeedbackForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "feedbackform_feedbackform",
+      "label": "FeedbackForm()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/feedback/FeedbackForm.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_feedback_starrating_tsx",
+      "label": "StarRating.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/feedback/StarRating.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "starrating_starrating",
+      "label": "StarRating()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/feedback/StarRating.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_doctors_adddoctormodal_tsx",
+      "label": "AddDoctorModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/doctors/AddDoctorModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "adddoctormodal_adddoctormodal",
+      "label": "AddDoctorModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/doctors/AddDoctorModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_doctors_doctorcard_tsx",
+      "label": "DoctorCard.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/doctors/DoctorCard.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "doctorcard_doctorcard",
+      "label": "DoctorCard()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/doctors/DoctorCard.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_doctors_schedulemodal_tsx",
+      "label": "ScheduleModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/doctors/ScheduleModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "schedulemodal_schedulemodal",
+      "label": "ScheduleModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/doctors/ScheduleModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_appointments_bookappointmentmodal_tsx",
+      "label": "BookAppointmentModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/BookAppointmentModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "bookappointmentmodal_bookappointmentmodal",
+      "label": "BookAppointmentModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/BookAppointmentModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_appointments_appointmentdetailsheet_tsx",
+      "label": "AppointmentDetailSheet.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/AppointmentDetailSheet.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "appointmentdetailsheet_appointmentdetailsheet",
+      "label": "AppointmentDetailSheet()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/AppointmentDetailSheet.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_appointments_appointmentcalendar_tsx",
+      "label": "AppointmentCalendar.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/AppointmentCalendar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "appointmentcalendar_appointmentcalendar",
+      "label": "AppointmentCalendar()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/AppointmentCalendar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_appointments_reschedulemodal_tsx",
+      "label": "RescheduleModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/RescheduleModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "reschedulemodal_reschedulemodal",
+      "label": "RescheduleModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/RescheduleModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_modules_appointments_walkinmodal_tsx",
+      "label": "WalkInModal.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/WalkInModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "walkinmodal_walkinmodal",
+      "label": "WalkInModal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/WalkInModal.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_ui_label_tsx",
+      "label": "label.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/label.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "label_label",
+      "label": "Label()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/label.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "components_ui_button_tsx",
+      "label": "button.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/button.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "button_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/button.tsx",
+      "source_location": "L61"
+    },
+    {
+      "id": "components_ui_separator_tsx",
+      "label": "separator.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/separator.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "separator_separator",
+      "label": "Separator()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/separator.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "components_ui_dialog_tsx",
+      "label": "dialog.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "dialog_dialog",
+      "label": "Dialog()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "dialog_dialogtrigger",
+      "label": "DialogTrigger()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L16"
+    },
+    {
+      "id": "dialog_dialogportal",
+      "label": "DialogPortal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L22"
+    },
+    {
+      "id": "dialog_dialogclose",
+      "label": "DialogClose()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L28"
+    },
+    {
+      "id": "dialog_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L63"
+    },
+    {
+      "id": "components_ui_select_tsx",
+      "label": "select.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "select_select",
+      "label": "Select()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L9"
+    },
+    {
+      "id": "select_selectgroup",
+      "label": "SelectGroup()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "select_selectvalue",
+      "label": "SelectValue()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L28"
+    },
+    {
+      "id": "select_selecttrigger",
+      "label": "SelectTrigger()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L34"
+    },
+    {
+      "id": "select_selectcontent",
+      "label": "SelectContent()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L60"
+    },
+    {
+      "id": "components_ui_badge_tsx",
+      "label": "badge.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/badge.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "badge_badge",
+      "label": "Badge()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/badge.tsx",
+      "source_location": "L30"
+    },
+    {
+      "id": "components_ui_avatar_tsx",
+      "label": "avatar.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/avatar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "avatar_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/avatar.tsx",
+      "source_location": "L35"
+    },
+    {
+      "id": "avatar_avatarbadge",
+      "label": "AvatarBadge()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/avatar.tsx",
+      "source_location": "L60"
+    },
+    {
+      "id": "components_ui_popover_tsx",
+      "label": "popover.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "popover_popover",
+      "label": "Popover()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L8"
+    },
+    {
+      "id": "popover_popovertrigger",
+      "label": "PopoverTrigger()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "popover_popoverdescription",
+      "label": "PopoverDescription()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L68"
+    },
+    {
+      "id": "components_ui_textarea_tsx",
+      "label": "textarea.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/textarea.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "textarea_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/textarea.tsx",
+      "source_location": "L9"
+    },
+    {
+      "id": "components_ui_input_tsx",
+      "label": "input.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/input.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "input_input",
+      "label": "Input()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/input.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "components_ui_table_tsx",
+      "label": "table.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "table_table",
+      "label": "Table()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "table_tableheader",
+      "label": "TableHeader()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L22"
+    },
+    {
+      "id": "table_tablebody",
+      "label": "TableBody()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L32"
+    },
+    {
+      "id": "table_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L46"
+    },
+    {
+      "id": "components_ui_dropdown_menu_tsx",
+      "label": "dropdown-menu.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "dropdown_menu_dropdownmenu",
+      "label": "DropdownMenu()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L9"
+    },
+    {
+      "id": "dropdown_menu_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L97"
+    },
+    {
+      "id": "components_ui_calendar_tsx",
+      "label": "calendar.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "calendar_calendar",
+      "label": "Calendar()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L15"
+    },
+    {
+      "id": "calendar_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L212"
+    },
+    {
+      "id": "components_ui_tabs_tsx",
+      "label": "tabs.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/tabs.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "tabs_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/tabs.tsx",
+      "source_location": "L65"
+    },
+    {
+      "id": "components_ui_card_tsx",
+      "label": "card.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/card.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "card_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/card.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "card_cardaction",
+      "label": "CardAction()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/card.tsx",
+      "source_location": "L59"
+    },
+    {
+      "id": "components_ui_sonner_tsx",
+      "label": "sonner.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sonner.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_ui_sheet_tsx",
+      "label": "sheet.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "sheet_sheet",
+      "label": "Sheet()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L10"
+    },
+    {
+      "id": "sheet_sheettrigger",
+      "label": "SheetTrigger()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L14"
+    },
+    {
+      "id": "sheet_sheetclose",
+      "label": "SheetClose()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L20"
+    },
+    {
+      "id": "sheet_sheetportal",
+      "label": "SheetPortal()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L26"
+    },
+    {
+      "id": "sheet_cn",
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L64"
+    },
+    {
+      "id": "sheet_sheetdescription",
+      "label": "SheetDescription()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L125"
+    },
+    {
+      "id": "components_shared_statcard_tsx",
+      "label": "StatCard.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/StatCard.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "statcard_statcard",
+      "label": "StatCard()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/StatCard.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_taginput_tsx",
+      "label": "TagInput.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/TagInput.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "taginput_taginput",
+      "label": "TagInput()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/TagInput.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_dashboardlayout_tsx",
+      "label": "DashboardLayout.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/DashboardLayout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "dashboardlayout_dashboardlayout",
+      "label": "DashboardLayout()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/DashboardLayout.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_sidebar_tsx",
+      "label": "Sidebar.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/Sidebar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "sidebar_sidebar",
+      "label": "Sidebar()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/Sidebar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_datatable_tsx",
+      "label": "DataTable.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/DataTable.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "datatable_datatable",
+      "label": "DataTable()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/DataTable.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_slotpicker_tsx",
+      "label": "SlotPicker.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/SlotPicker.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "slotpicker_slotpicker",
+      "label": "SlotPicker()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/SlotPicker.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_daterangepicker_tsx",
+      "label": "DateRangePicker.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/DateRangePicker.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "daterangepicker_daterangepicker",
+      "label": "DateRangePicker()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/DateRangePicker.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_interactiontimeline_tsx",
+      "label": "InteractionTimeline.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/InteractionTimeline.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "interactiontimeline_interactiontimeline",
+      "label": "InteractionTimeline()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/InteractionTimeline.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_confirmdialog_tsx",
+      "label": "ConfirmDialog.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/ConfirmDialog.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "confirmdialog_confirmdialog",
+      "label": "ConfirmDialog()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/ConfirmDialog.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_topbar_tsx",
+      "label": "Topbar.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/Topbar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "topbar_topbar",
+      "label": "Topbar()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/Topbar.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_notificationbell_tsx",
+      "label": "NotificationBell.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/NotificationBell.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "notificationbell_notificationbell",
+      "label": "NotificationBell()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/NotificationBell.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "components_shared_emergencybanner_tsx",
+      "label": "EmergencyBanner.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/EmergencyBanner.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "emergencybanner_emergencybanner",
+      "label": "EmergencyBanner()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/components/shared/EmergencyBanner.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "emails_followupreminderemail_tsx",
+      "label": "FollowUpReminderEmail.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/FollowUpReminderEmail.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "followupreminderemail_followupreminderemail",
+      "label": "FollowUpReminderEmail()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/FollowUpReminderEmail.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "emails_billingalertemail_tsx",
+      "label": "BillingAlertEmail.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/BillingAlertEmail.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "billingalertemail_billingalertemail",
+      "label": "BillingAlertEmail()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/BillingAlertEmail.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "emails_prescriptionissuedemail_tsx",
+      "label": "PrescriptionIssuedEmail.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/PrescriptionIssuedEmail.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "prescriptionissuedemail_prescriptionissuedemail",
+      "label": "PrescriptionIssuedEmail()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/PrescriptionIssuedEmail.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "emails_appointmentconfirmationemail_tsx",
+      "label": "AppointmentConfirmationEmail.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/AppointmentConfirmationEmail.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "appointmentconfirmationemail_appointmentconfirmationemail",
+      "label": "AppointmentConfirmationEmail()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/AppointmentConfirmationEmail.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "emails_appointmentreminderemail_tsx",
+      "label": "AppointmentReminderEmail.tsx",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/AppointmentReminderEmail.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "appointmentreminderemail_appointmentreminderemail",
+      "label": "AppointmentReminderEmail()",
+      "file_type": "code",
+      "source_file": "/home/krishna/depression/CRM/emails/AppointmentReminderEmail.tsx",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "tailwind_config_ts",
+      "target": "tailwindcss",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/tailwind.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "next_config_ts",
+      "target": "next",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/next.config.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "types_index_ts",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/types/index.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_utils_ts",
+      "target": "clsx",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/utils.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_utils_ts",
+      "target": "tailwind_merge",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/utils.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_utils_ts",
+      "target": "utils_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/utils.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_supabase_server_ts",
+      "target": "ssr",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/server.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_supabase_server_ts",
+      "target": "supabase_js",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/server.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_supabase_server_ts",
+      "target": "headers",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/server.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_supabase_server_ts",
+      "target": "database_types",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/server.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_supabase_server_ts",
+      "target": "server_createsupabaseserverclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/server.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_supabase_server_ts",
+      "target": "server_createserviceroleclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/server.ts",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_supabase_client_ts",
+      "target": "ssr",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/client.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_supabase_client_ts",
+      "target": "database_types",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/lib/supabase/client.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "app_layout_tsx",
+      "target": "next",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/layout.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_layout_tsx",
+      "target": "home_krishna_depression_crm_app_globals_css",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/layout.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "app_layout_tsx",
+      "target": "google",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_layout_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/layout.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_layout_tsx",
+      "target": "sonner",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/layout.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_layout_tsx",
+      "target": "layout_rootlayout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/layout.tsx",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "app_page_tsx",
+      "target": "page_home",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_layout_tsx",
+      "target": "layout_dashboardlayout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/layout.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_page_tsx",
+      "target": "page_admindashboardpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_billing_page_tsx",
+      "target": "page_adminbillingpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/billing/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_billing_id_page_tsx",
+      "target": "page_adminbilldetailpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/billing/[id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_referrals_page_tsx",
+      "target": "page_adminreferralspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/referrals/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_notifications_page_tsx",
+      "target": "page_adminnotificationspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/notifications/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_follow_ups_page_tsx",
+      "target": "page_adminfollowupspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/follow-ups/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_patients_page_tsx",
+      "target": "page_adminpatientspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/patients/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_patients_id_page_tsx",
+      "target": "page_adminpatientprofilepage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/patients/[id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_feedback_page_tsx",
+      "target": "page_adminfeedbackpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/feedback/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_analytics_page_tsx",
+      "target": "page_adminanalyticspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/analytics/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_audit_log_page_tsx",
+      "target": "page_adminauditlogpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/audit-log/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_doctors_page_tsx",
+      "target": "page_admindoctorspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/doctors/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_doctors_id_page_tsx",
+      "target": "page_admindoctorprofilepage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/doctors/[id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_admin_appointments_page_tsx",
+      "target": "page_adminappointmentspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/admin/appointments/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_patient_page_tsx",
+      "target": "page_patientdashboardpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_patient_billing_page_tsx",
+      "target": "page_patientbillingpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/billing/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_patient_prescriptions_page_tsx",
+      "target": "page_patientprescriptionspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/prescriptions/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_patient_records_page_tsx",
+      "target": "page_patientrecordspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/records/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_patient_appointments_page_tsx",
+      "target": "page_patientappointmentspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/patient/appointments/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_doctor_page_tsx",
+      "target": "page_doctordashboardpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_doctor_prescriptions_page_tsx",
+      "target": "page_doctorprescriptionspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/prescriptions/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_doctor_prescriptions_id_page_tsx",
+      "target": "page_doctorprescriptiondetailpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/prescriptions/[id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_doctor_prescriptions_new_page_tsx",
+      "target": "page_doctornewprescriptionpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/prescriptions/new/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_doctor_referrals_page_tsx",
+      "target": "page_doctorreferralspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/referrals/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_doctor_follow_ups_page_tsx",
+      "target": "page_doctorfollowupspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/follow-ups/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_doctor_patients_page_tsx",
+      "target": "page_doctorpatientspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/patients/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_doctor_patients_id_page_tsx",
+      "target": "page_doctorpatientprofilepage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/patients/[id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_doctor_appointments_page_tsx",
+      "target": "page_doctorappointmentspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/doctor/appointments/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_receptionist_page_tsx",
+      "target": "page_receptionistdashboardpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_receptionist_billing_page_tsx",
+      "target": "page_receptionistbillingpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/billing/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_receptionist_billing_id_page_tsx",
+      "target": "page_receptionistbilldetailpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/billing/[id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_receptionist_patients_page_tsx",
+      "target": "page_receptionistpatientspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/patients/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_receptionist_patients_id_page_tsx",
+      "target": "page_receptionistpatientprofilepage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/patients/[id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_dashboard_receptionist_appointments_page_tsx",
+      "target": "page_receptionistappointmentspage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(dashboard)/receptionist/appointments/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "navigation",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "zod",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "react_hook_form",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "sonner",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "client",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "input",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "label",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_auth_login_page_tsx",
+      "target": "page_onsubmit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/(auth)/login/page.tsx",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_billing_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_billing_route_ts",
+      "target": "route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_billing_id_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/[id]/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_billing_id_route_ts",
+      "target": "route_patch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/[id]/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_billing_id_pdf_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/[id]/pdf/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_billing_id_pdf_route_ts",
+      "target": "route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/billing/[id]/pdf/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_admin_create_user_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/admin/create-user/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_admin_create_user_route_ts",
+      "target": "route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/admin/create-user/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_payments_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/payments/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_payments_route_ts",
+      "target": "route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/payments/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_prescriptions_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/prescriptions/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_prescriptions_route_ts",
+      "target": "route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/prescriptions/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_prescriptions_id_pdf_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/prescriptions/[id]/pdf/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_prescriptions_id_pdf_route_ts",
+      "target": "route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/prescriptions/[id]/pdf/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_cron_follow_up_reminders_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/cron/follow-up-reminders/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_cron_follow_up_reminders_route_ts",
+      "target": "route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/cron/follow-up-reminders/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_cron_appointment_reminders_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/cron/appointment-reminders/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_cron_appointment_reminders_route_ts",
+      "target": "route_get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/cron/appointment-reminders/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_appointments_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/appointments/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_appointments_route_ts",
+      "target": "route_post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/appointments/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_appointments_id_route_ts",
+      "target": "server",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/appointments/[id]/route.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "app_api_appointments_id_route_ts",
+      "target": "route_patch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/api/appointments/[id]/route.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "app_feedback_appointment_id_page_tsx",
+      "target": "page_feedbackpage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/app/feedback/[appointment_id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "hooks_userole_ts",
+      "target": "userole_userole",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/hooks/useRole.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "hooks_useuser_ts",
+      "target": "useuser_useuser",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/hooks/useUser.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "hooks_userealtimetable_ts",
+      "target": "userealtimetable_userealtimetable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/hooks/useRealtimeTable.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_billing_recordpaymentmodal_tsx",
+      "target": "recordpaymentmodal_recordpaymentmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/RecordPaymentModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_billing_billitemrow_tsx",
+      "target": "billitemrow_billitemrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/BillItemRow.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_billing_invoicepdf_tsx",
+      "target": "invoicepdf_invoicepdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/InvoicePDF.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_billing_createbillmodal_tsx",
+      "target": "createbillmodal_createbillmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/billing/CreateBillModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_prescriptions_prescriptionform_tsx",
+      "target": "prescriptionform_prescriptionform",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/prescriptions/PrescriptionForm.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_prescriptions_prescriptionpdf_tsx",
+      "target": "prescriptionpdf_prescriptionpdf",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/prescriptions/PrescriptionPDF.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_prescriptions_medicinerow_tsx",
+      "target": "medicinerow_medicinerow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/prescriptions/MedicineRow.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_referrals_createreferralmodal_tsx",
+      "target": "createreferralmodal_createreferralmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/referrals/CreateReferralModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_follow_ups_createfollowupmodal_tsx",
+      "target": "createfollowupmodal_createfollowupmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/follow-ups/CreateFollowUpModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_audit_diffmodal_tsx",
+      "target": "diffmodal_diffmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/audit/DiffModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_patients_registerpatientmodal_tsx",
+      "target": "registerpatientmodal_registerpatientmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/patients/RegisterPatientModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_patients_emergencyprofilemodal_tsx",
+      "target": "emergencyprofilemodal_emergencyprofilemodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/patients/EmergencyProfileModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_patients_patientprofiletabs_tsx",
+      "target": "patientprofiletabs_patientprofiletabs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/patients/PatientProfileTabs.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_medical_records_addrecordmodal_tsx",
+      "target": "addrecordmodal_addrecordmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/medical-records/AddRecordModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_feedback_feedbackform_tsx",
+      "target": "feedbackform_feedbackform",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/feedback/FeedbackForm.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_feedback_starrating_tsx",
+      "target": "starrating_starrating",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/feedback/StarRating.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_doctors_adddoctormodal_tsx",
+      "target": "adddoctormodal_adddoctormodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/doctors/AddDoctorModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_doctors_doctorcard_tsx",
+      "target": "doctorcard_doctorcard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/doctors/DoctorCard.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_doctors_schedulemodal_tsx",
+      "target": "schedulemodal_schedulemodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/doctors/ScheduleModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_appointments_bookappointmentmodal_tsx",
+      "target": "bookappointmentmodal_bookappointmentmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/BookAppointmentModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_appointments_appointmentdetailsheet_tsx",
+      "target": "appointmentdetailsheet_appointmentdetailsheet",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/AppointmentDetailSheet.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_appointments_appointmentcalendar_tsx",
+      "target": "appointmentcalendar_appointmentcalendar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/AppointmentCalendar.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_appointments_reschedulemodal_tsx",
+      "target": "reschedulemodal_reschedulemodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/RescheduleModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_modules_appointments_walkinmodal_tsx",
+      "target": "walkinmodal_walkinmodal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/modules/appointments/WalkInModal.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_label_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/label.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_label_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/label.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_label_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/label.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_label_tsx",
+      "target": "label_label",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/label.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_button_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/button.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_button_tsx",
+      "target": "class_variance_authority",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/button.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_button_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/button.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_button_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/button.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_button_tsx",
+      "target": "button_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/button.tsx",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_separator_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/separator.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_separator_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/separator.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_separator_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/separator.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_separator_tsx",
+      "target": "separator_separator",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/separator.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "dialog_dialog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "dialog_dialogtrigger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "dialog_dialogportal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "dialog_dialogclose",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "dialog_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dialog_tsx",
+      "target": "dialog_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dialog.tsx",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_select_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_select_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_select_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_select_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_select_tsx",
+      "target": "select_select",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_select_tsx",
+      "target": "select_selectgroup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_select_tsx",
+      "target": "select_selectvalue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_select_tsx",
+      "target": "select_selecttrigger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_select_tsx",
+      "target": "select_selectcontent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/select.tsx",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_badge_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/badge.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_badge_tsx",
+      "target": "class_variance_authority",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/badge.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_badge_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/badge.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_badge_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/badge.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_badge_tsx",
+      "target": "badge_badge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/badge.tsx",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_avatar_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/avatar.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_avatar_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/avatar.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_avatar_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/avatar.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_avatar_tsx",
+      "target": "avatar_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/avatar.tsx",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_avatar_tsx",
+      "target": "avatar_avatarbadge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/avatar.tsx",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_popover_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_popover_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_popover_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_popover_tsx",
+      "target": "popover_popover",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_popover_tsx",
+      "target": "popover_popovertrigger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_popover_tsx",
+      "target": "popover_popoverdescription",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/popover.tsx",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_textarea_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/textarea.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_textarea_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/textarea.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_textarea_tsx",
+      "target": "textarea_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/textarea.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_input_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/input.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_input_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/input.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_input_tsx",
+      "target": "input_input",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/input.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_table_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_table_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_table_tsx",
+      "target": "table_table",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_table_tsx",
+      "target": "table_tableheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_table_tsx",
+      "target": "table_tablebody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_table_tsx",
+      "target": "table_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_table_tsx",
+      "target": "table_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_table_tsx",
+      "target": "table_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_table_tsx",
+      "target": "table_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/table.tsx",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dropdown_menu_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dropdown_menu_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dropdown_menu_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dropdown_menu_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dropdown_menu_tsx",
+      "target": "dropdown_menu_dropdownmenu",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dropdown_menu_tsx",
+      "target": "dropdown_menu_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dropdown_menu_tsx",
+      "target": "dropdown_menu_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L201",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_dropdown_menu_tsx",
+      "target": "dropdown_menu_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/dropdown-menu.tsx",
+      "source_location": "L247",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_calendar_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_calendar_tsx",
+      "target": "react_day_picker",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_calendar_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_calendar_tsx",
+      "target": "button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_calendar_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_calendar_tsx",
+      "target": "calendar_calendar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_calendar_tsx",
+      "target": "calendar_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/calendar.tsx",
+      "source_location": "L212",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_tabs_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/tabs.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_tabs_tsx",
+      "target": "class_variance_authority",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/tabs.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_tabs_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/tabs.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_tabs_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/tabs.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_tabs_tsx",
+      "target": "tabs_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/tabs.tsx",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_card_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/card.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_card_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/card.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_card_tsx",
+      "target": "card_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/card.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_card_tsx",
+      "target": "card_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/card.tsx",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_card_tsx",
+      "target": "card_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/card.tsx",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_card_tsx",
+      "target": "card_cardaction",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/card.tsx",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sonner_tsx",
+      "target": "next_themes",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sonner.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sonner_tsx",
+      "target": "sonner",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sonner.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sonner_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sonner.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "radix_ui",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "utils",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "button",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "lucide_react",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "sheet_sheet",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "sheet_sheettrigger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "sheet_sheetclose",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "sheet_sheetportal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "sheet_cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "components_ui_sheet_tsx",
+      "target": "sheet_sheetdescription",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/ui/sheet.tsx",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_statcard_tsx",
+      "target": "statcard_statcard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/StatCard.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_taginput_tsx",
+      "target": "taginput_taginput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/TagInput.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_dashboardlayout_tsx",
+      "target": "dashboardlayout_dashboardlayout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/DashboardLayout.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_sidebar_tsx",
+      "target": "sidebar_sidebar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/Sidebar.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_datatable_tsx",
+      "target": "datatable_datatable",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/DataTable.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_slotpicker_tsx",
+      "target": "slotpicker_slotpicker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/SlotPicker.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_daterangepicker_tsx",
+      "target": "daterangepicker_daterangepicker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/DateRangePicker.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_interactiontimeline_tsx",
+      "target": "interactiontimeline_interactiontimeline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/InteractionTimeline.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_confirmdialog_tsx",
+      "target": "confirmdialog_confirmdialog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/ConfirmDialog.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_topbar_tsx",
+      "target": "topbar_topbar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/Topbar.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_notificationbell_tsx",
+      "target": "notificationbell_notificationbell",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/NotificationBell.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_shared_emergencybanner_tsx",
+      "target": "emergencybanner_emergencybanner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/components/shared/EmergencyBanner.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "emails_followupreminderemail_tsx",
+      "target": "followupreminderemail_followupreminderemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/emails/FollowUpReminderEmail.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "emails_billingalertemail_tsx",
+      "target": "billingalertemail_billingalertemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/emails/BillingAlertEmail.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "emails_prescriptionissuedemail_tsx",
+      "target": "prescriptionissuedemail_prescriptionissuedemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/emails/PrescriptionIssuedEmail.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "emails_appointmentconfirmationemail_tsx",
+      "target": "appointmentconfirmationemail_appointmentconfirmationemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/emails/AppointmentConfirmationEmail.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "emails_appointmentreminderemail_tsx",
+      "target": "appointmentreminderemail_appointmentreminderemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/home/krishna/depression/CRM/emails/AppointmentReminderEmail.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

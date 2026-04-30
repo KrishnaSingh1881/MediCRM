@@ -1,0 +1,1600 @@
+FILE: app/(dashboard)/admin/billing/[id]/page.tsx
+export default function AdminBillDetailPage() {
+  return <div>Admin Bill Detail</div>
+}
+FILE: app/(dashboard)/admin/billing/page.tsx
+export default function AdminBillingPage() {
+  return <div>Admin Billing</div>
+}
+FILE: app/(dashboard)/admin/referrals/page.tsx
+export default function AdminReferralsPage() {
+  return <div>Admin Referrals</div>
+}
+FILE: app/(dashboard)/admin/notifications/page.tsx
+export default function AdminNotificationsPage() {
+  return <div>Admin Notifications</div>
+}
+FILE: app/(dashboard)/admin/follow-ups/page.tsx
+export default function AdminFollowUpsPage() {
+  return <div>Admin Follow-ups</div>
+}
+FILE: app/(dashboard)/admin/patients/[id]/page.tsx
+export default function AdminPatientProfilePage() {
+  return <div>Admin Patient Profile</div>
+}
+FILE: app/(dashboard)/admin/patients/page.tsx
+export default function AdminPatientsPage() {
+  return <div>Admin Patients</div>
+}
+FILE: app/(dashboard)/admin/feedback/page.tsx
+export default function AdminFeedbackPage() {
+  return <div>Admin Feedback</div>
+}
+FILE: app/(dashboard)/admin/analytics/page.tsx
+export default function AdminAnalyticsPage() {
+  return <div>Admin Analytics</div>
+}
+FILE: app/(dashboard)/admin/audit-log/page.tsx
+export default function AdminAuditLogPage() {
+  return <div>Admin Audit Log</div>
+}
+FILE: app/(dashboard)/admin/page.tsx
+export default function AdminDashboardPage() {
+  return <div>Admin Dashboard</div>
+}
+FILE: app/(dashboard)/admin/doctors/[id]/page.tsx
+export default function AdminDoctorProfilePage() {
+  return <div>Admin Doctor Profile</div>
+}
+FILE: app/(dashboard)/admin/doctors/page.tsx
+export default function AdminDoctorsPage() {
+  return <div>Admin Doctors</div>
+}
+FILE: app/(dashboard)/admin/appointments/page.tsx
+export default function AdminAppointmentsPage() {
+  return <div>Admin Appointments</div>
+}
+FILE: app/(dashboard)/patient/billing/page.tsx
+export default function PatientBillingPage() {
+  return <div>Patient Billing</div>
+}
+FILE: app/(dashboard)/patient/prescriptions/page.tsx
+export default function PatientPrescriptionsPage() {
+  return <div>Patient Prescriptions</div>
+}
+FILE: app/(dashboard)/patient/records/page.tsx
+export default function PatientRecordsPage() {
+  return <div>Patient Records</div>
+}
+FILE: app/(dashboard)/patient/page.tsx
+export default function PatientDashboardPage() {
+  return <div>Patient Dashboard</div>
+}
+FILE: app/(dashboard)/patient/appointments/page.tsx
+export default function PatientAppointmentsPage() {
+  return <div>Patient Appointments</div>
+}
+FILE: app/(dashboard)/layout.tsx
+export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+  return <div>{children}</div>
+}
+FILE: app/(dashboard)/doctor/prescriptions/[id]/page.tsx
+export default function DoctorPrescriptionDetailPage() {
+  return <div>Prescription Detail</div>
+}
+FILE: app/(dashboard)/doctor/prescriptions/new/page.tsx
+export default function DoctorNewPrescriptionPage() {
+  return <div>New Prescription</div>
+}
+FILE: app/(dashboard)/doctor/prescriptions/page.tsx
+export default function DoctorPrescriptionsPage() {
+  return <div>Doctor Prescriptions</div>
+}
+FILE: app/(dashboard)/doctor/referrals/page.tsx
+export default function DoctorReferralsPage() {
+  return <div>Doctor Referrals</div>
+}
+FILE: app/(dashboard)/doctor/follow-ups/page.tsx
+export default function DoctorFollowUpsPage() {
+  return <div>Doctor Follow-ups</div>
+}
+FILE: app/(dashboard)/doctor/patients/[id]/page.tsx
+export default function DoctorPatientProfilePage() {
+  return <div>Doctor Patient Profile</div>
+}
+FILE: app/(dashboard)/doctor/patients/page.tsx
+export default function DoctorPatientsPage() {
+  return <div>Doctor Patients</div>
+}
+FILE: app/(dashboard)/doctor/page.tsx
+export default function DoctorDashboardPage() {
+  return <div>Doctor Dashboard</div>
+}
+FILE: app/(dashboard)/doctor/appointments/page.tsx
+export default function DoctorAppointmentsPage() {
+  return <div>Doctor Appointments</div>
+}
+FILE: app/(dashboard)/receptionist/billing/[id]/page.tsx
+export default function ReceptionistBillDetailPage() {
+  return <div>Receptionist Bill Detail</div>
+}
+FILE: app/(dashboard)/receptionist/billing/page.tsx
+export default function ReceptionistBillingPage() {
+  return <div>Receptionist Billing</div>
+}
+FILE: app/(dashboard)/receptionist/patients/[id]/page.tsx
+export default function ReceptionistPatientProfilePage() {
+  return <div>Receptionist Patient Profile</div>
+}
+FILE: app/(dashboard)/receptionist/patients/page.tsx
+export default function ReceptionistPatientsPage() {
+  return <div>Receptionist Patients</div>
+}
+FILE: app/(dashboard)/receptionist/page.tsx
+export default function ReceptionistDashboardPage() {
+  return <div>Receptionist Dashboard</div>
+}
+FILE: app/(dashboard)/receptionist/appointments/page.tsx
+export default function ReceptionistAppointmentsPage() {
+  return <div>Receptionist Appointments</div>
+}
+FILE: app/(auth)/login/page.tsx
+'use client'
+
+import { useState } from 'react'
+import { useRouter } from 'next/navigation'
+import { z } from 'zod'
+import { useForm } from 'react-hook-form'
+import { toast } from 'sonner'
+import { Loader2 } from 'lucide-react'
+
+import { supabase } from '@/lib/supabase/client'
+import { Input } from '@/components/ui/input'
+import { Label } from '@/components/ui/label'
+
+// ---------------------------------------------------------------------------
+// Validation schema
+// ---------------------------------------------------------------------------
+
+const loginSchema = z.object({
+  email: z.string().min(1, 'Email is required').email('Enter a valid email address'),
+  password: z.string().min(1, 'Password is required'),
+})
+
+type LoginFormValues = z.infer<typeof loginSchema>
+
+// ---------------------------------------------------------------------------
+// Page component
+// ---------------------------------------------------------------------------
+
+export default function LoginPage() {
+  const router = useRouter()
+  const [isLoading, setIsLoading] = useState(false)
+
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useForm<LoginFormValues>({
+    defaultValues: { email: '', password: '' },
+  })
+
+  const onSubmit = async (data: LoginFormValues) => {
+    // Client-side zod validation (belt-and-suspenders on top of react-hook-form)
+    const parsed = loginSchema.safeParse(data)
+    if (!parsed.success) {
+      parsed.error.errors.forEach((e) => toast.error(e.message))
+      return
+    }
+
+    setIsLoading(true)
+    try {
+      const { error } = await supabase.auth.signInWithPassword({
+        email: parsed.data.email,
+        password: parsed.data.password,
+      })
+
+      if (error) {
+        // Surface the Supabase error message directly — it's already user-friendly
+        // e.g. "Invalid login credentials", "Email not confirmed", etc.
+        toast.error(error.message)
+        return
+      }
+
+      // Middleware will read the session cookie and redirect to the correct
+      // role-based dashboard. We just push to "/" as the entry point.
+      router.push('/')
+    } catch {
+      toast.error('An unexpected error occurred. Please try again.')
+    } finally {
+      setIsLoading(false)
+    }
+  }
+
+  return (
+    <main
+      className="min-h-screen flex items-center justify-center px-4"
+      style={{ backgroundColor: 'var(--deep-night)' }}
+    >
+      {/* Card */}
+      <div
+        className="w-full max-w-md rounded-2xl p-8 shadow-2xl"
+        style={{ backgroundColor: '#162147' }}
+      >
+        {/* Heading */}
+        <h1
+          className="text-3xl font-bold text-center mb-2 tracking-tight"
+          style={{
+            fontFamily: 'var(--font-playfair), serif',
+            color: '#F3F4D7',
+          }}
+        >
+          MediCRM
+        </h1>
+        <p
+          className="text-center text-sm mb-8"
+          style={{ color: 'rgba(243, 244, 215, 0.6)' }}
+        >
+          Sign in to your account
+        </p>
+
+        {/* Form */}
+        <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-5">
+          {/* Email field */}
+          <div className="space-y-1.5">
+            <Label
+              htmlFor="email"
+              style={{ color: '#F3F4D7' }}
+            >
+              Email
+            </Label>
+            <Input
+              id="email"
+              type="email"
+              autoComplete="email"
+              placeholder="you@example.com"
+              disabled={isLoading}
+              aria-invalid={!!errors.email}
+              aria-describedby={errors.email ? 'email-error' : undefined}
+              {...register('email', {
+                required: 'Email is required',
+                pattern: {
+                  value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
+                  message: 'Enter a valid email address',
+                },
+              })}
+            />
+            {errors.email && (
+              <p
+                id="email-error"
+                className="text-xs mt-1"
+                style={{ color: '#C76668' }}
+                role="alert"
+              >
+                {errors.email.message}
+              </p>
+            )}
+          </div>
+
+          {/* Password field */}
+          <div className="space-y-1.5">
+            <Label
+              htmlFor="password"
+              style={{ color: '#F3F4D7' }}
+            >
+              Password
+            </Label>
+            <Input
+              id="password"
+              type="password"
+              autoComplete="current-password"
+              placeholder="••••••••"
+              disabled={isLoading}
+              aria-invalid={!!errors.password}
+              aria-describedby={errors.password ? 'password-error' : undefined}
+              {...register('password', {
+                required: 'Password is required',
+              })}
+            />
+            {errors.password && (
+              <p
+                id="password-error"
+                className="text-xs mt-1"
+                style={{ color: '#C76668' }}
+                role="alert"
+              >
+                {errors.password.message}
+              </p>
+            )}
+          </div>
+
+          {/* Submit button */}
+          <button
+            type="submit"
+            disabled={isLoading}
+            className="w-full mt-2 py-2.5 px-4 rounded-lg font-semibold text-sm transition-opacity duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:cursor-not-allowed disabled:opacity-70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2"
+            style={{
+              backgroundColor: '#E09E80',
+              color: '#030029',
+              // Focus ring matches peach
+              // @ts-expect-error CSS custom property
+              '--tw-ring-color': '#E09E80',
+            }}
+          >
+            {isLoading ? (
+              <>
+                <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+                <span>Signing in…</span>
+              </>
+            ) : (
+              'Sign in'
+            )}
+          </button>
+        </form>
+      </div>
+    </main>
+  )
+}
+FILE: app/api/billing/[id]/route.ts
+import { NextResponse } from 'next/server'
+
+export async function PATCH() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/billing/[id]/pdf/route.ts
+import { NextResponse } from 'next/server'
+
+export async function GET() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/billing/route.ts
+import { NextResponse } from 'next/server'
+
+export async function POST() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/admin/create-user/route.ts
+import { NextResponse } from 'next/server'
+
+export async function POST() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/payments/route.ts
+import { NextResponse } from 'next/server'
+
+export async function POST() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/prescriptions/[id]/pdf/route.ts
+import { NextResponse } from 'next/server'
+
+export async function GET() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/prescriptions/route.ts
+import { NextResponse } from 'next/server'
+
+export async function POST() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/cron/follow-up-reminders/route.ts
+import { NextResponse } from 'next/server'
+
+export async function GET() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/cron/appointment-reminders/route.ts
+import { NextResponse } from 'next/server'
+
+export async function GET() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/appointments/[id]/route.ts
+import { NextResponse } from 'next/server'
+
+export async function PATCH() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/api/appointments/route.ts
+import { NextResponse } from 'next/server'
+
+export async function POST() {
+  return NextResponse.json({ message: 'Not implemented' }, { status: 501 })
+}
+FILE: app/layout.tsx
+import type { Metadata } from "next";
+import "./globals.css";
+import { Playfair_Display, DM_Sans } from "next/font/google";
+import { cn } from "@/lib/utils";
+import { Toaster } from "@/components/ui/sonner";
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  variable: "--font-playfair",
+  display: "swap",
+});
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  variable: "--font-dm-sans",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: "MediCRM",
+  description: "Healthcare CRM",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className={cn("dark", playfair.variable, dmSans.variable)}>
+      <body>
+        {children}
+        <Toaster richColors position="top-right" />
+      </body>
+    </html>
+  );
+}
+FILE: app/globals.css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Twilight Blossom Color Palette (hex) */
+    --deep-night: #030029;
+    --navy: #162147;
+    --cream: #F3F4D7;
+    --peach: #E09E80;
+    --rose: #C76668;
+
+    /*
+     * Twilight Blossom Color Palette (HSL — for shadcn/ui semantic variables)
+     * #030029 → deep-night  → 243 100%  8%
+     * #162147 → navy        → 222  52% 18%
+     * #F3F4D7 → cream       →  62  62% 90%
+     * #E09E80 → peach       →  21  60% 69%
+     * #C76668 → rose        → 359  42% 59%
+     *
+     * This app uses the Twilight Blossom dark theme as the default.
+     * All shadcn/ui semantic variables are mapped to the dark palette here
+     * so the theme applies without requiring a .dark class on <html>.
+     */
+
+    /* shadcn/ui semantic variables — Twilight Blossom dark theme (default) */
+    --background: 243 100% 8%;         /* deep-night — main page background */
+    --foreground: 62 62% 90%;          /* cream — primary text */
+    --card: 222 52% 18%;               /* navy — card backgrounds */
+    --card-foreground: 62 62% 90%;     /* cream — text on cards */
+    --popover: 222 52% 18%;            /* navy — popover backgrounds */
+    --popover-foreground: 62 62% 90%;  /* cream — text on popovers */
+    --primary: 21 60% 69%;             /* peach — primary buttons/accents */
+    --primary-foreground: 243 100% 8%; /* deep-night — text on primary elements */
+    --secondary: 222 52% 25%;          /* slightly lighter navy */
+    --secondary-foreground: 62 62% 90%; /* cream */
+    --muted: 222 40% 14%;              /* dark muted tone between deep-night and navy */
+    --muted-foreground: 62 20% 65%;    /* muted cream */
+    --accent: 21 60% 69%;              /* peach — accent */
+    --accent-foreground: 243 100% 8%;  /* deep-night — text on accent */
+    --destructive: 359 42% 59%;        /* rose — destructive actions */
+    --destructive-foreground: 62 62% 90%; /* cream — text on destructive */
+    --border: 222 40% 28%;             /* subtle navy border */
+    --input: 222 40% 22%;              /* slightly lighter than background for inputs */
+    --ring: 21 60% 69%;                /* peach — focus ring */
+    --radius: 0.625rem;
+    --chart-1: 21 60% 69%;             /* peach */
+    --chart-2: 62 62% 90%;             /* cream */
+    --chart-3: 359 42% 59%;            /* rose */
+    --chart-4: 222 52% 40%;            /* lighter navy */
+    --chart-5: 243 60% 30%;            /* mid deep-night */
+    --sidebar: 222 52% 18%;            /* navy sidebar */
+    --sidebar-foreground: 62 62% 90%;  /* cream */
+    --sidebar-primary: 21 60% 69%;     /* peach */
+    --sidebar-primary-foreground: 243 100% 8%;
+    --sidebar-accent: 222 40% 22%;     /* muted navy */
+    --sidebar-accent-foreground: 62 62% 90%; /* cream */
+    --sidebar-border: 222 40% 28%;
+    --sidebar-ring: 21 60% 69%;        /* peach */
+  }
+
+  /* .dark mirrors :root since this is a dark-first app.
+     Kept for compatibility with any dark: Tailwind utilities. */
+  .dark {
+    --background: 243 100% 8%;
+    --foreground: 62 62% 90%;
+    --card: 222 52% 18%;
+    --card-foreground: 62 62% 90%;
+    --popover: 222 52% 18%;
+    --popover-foreground: 62 62% 90%;
+    --primary: 21 60% 69%;
+    --primary-foreground: 243 100% 8%;
+    --secondary: 222 52% 25%;
+    --secondary-foreground: 62 62% 90%;
+    --muted: 222 40% 14%;
+    --muted-foreground: 62 20% 65%;
+    --accent: 21 60% 69%;
+    --accent-foreground: 243 100% 8%;
+    --destructive: 359 42% 59%;
+    --destructive-foreground: 62 62% 90%;
+    --border: 222 40% 28%;
+    --input: 222 40% 22%;
+    --ring: 21 60% 69%;
+    --chart-1: 21 60% 69%;
+    --chart-2: 62 62% 90%;
+    --chart-3: 359 42% 59%;
+    --chart-4: 222 52% 40%;
+    --chart-5: 243 60% 30%;
+    --sidebar: 222 52% 18%;
+    --sidebar-foreground: 62 62% 90%;
+    --sidebar-primary: 21 60% 69%;
+    --sidebar-primary-foreground: 243 100% 8%;
+    --sidebar-accent: 222 40% 22%;
+    --sidebar-accent-foreground: 62 62% 90%;
+    --sidebar-border: 222 40% 28%;
+    --sidebar-ring: 21 60% 69%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-dm-sans), sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-playfair), serif;
+  }
+}
+FILE: app/feedback/[appointment_id]/page.tsx
+export default function FeedbackPage() {
+  return <div>Feedback Form</div>
+}
+FILE: app/page.tsx
+export default function Home() {
+  return (
+    <main>
+      <h1>MediCRM</h1>
+    </main>
+  );
+}
+FILE: lib/notifications.ts
+// TODO: implement notifyPatient() orchestrator
+export {}
+FILE: lib/constants.ts
+/**
+ * lib/constants.ts
+ *
+ * App-wide constants for MediCRM — enums, SMS templates, config values,
+ * design tokens, and route mappings.
+ *
+ * No external dependencies — pure TypeScript constants only.
+ */
+
+// ---------------------------------------------------------------------------
+// Enums (as const objects matching Supabase schema enum values)
+// ---------------------------------------------------------------------------
+
+export const USER_ROLE = {
+  admin: "admin",
+  doctor: "doctor",
+  receptionist: "receptionist",
+  patient: "patient",
+} as const;
+export type UserRole = (typeof USER_ROLE)[keyof typeof USER_ROLE];
+
+export const GENDER = {
+  male: "male",
+  female: "female",
+  other: "other",
+} as const;
+export type Gender = (typeof GENDER)[keyof typeof GENDER];
+
+export const PATIENT_STATUS = {
+  active: "active",
+  inactive: "inactive",
+  deceased: "deceased",
+} as const;
+export type PatientStatus = (typeof PATIENT_STATUS)[keyof typeof PATIENT_STATUS];
+
+export const APPOINTMENT_TYPE = {
+  scheduled: "scheduled",
+  walk_in: "walk_in",
+  emergency: "emergency",
+  follow_up: "follow_up",
+} as const;
+export type AppointmentType = (typeof APPOINTMENT_TYPE)[keyof typeof APPOINTMENT_TYPE];
+
+export const APPOINTMENT_STATUS = {
+  pending: "pending",
+  confirmed: "confirmed",
+  completed: "completed",
+  cancelled: "cancelled",
+  no_show: "no_show",
+} as const;
+export type AppointmentStatus = (typeof APPOINTMENT_STATUS)[keyof typeof APPOINTMENT_STATUS];
+
+export const APPOINTMENT_PRIORITY = {
+  normal: "normal",
+  urgent: "urgent",
+  critical: "critical",
+} as const;
+export type AppointmentPriority = (typeof APPOINTMENT_PRIORITY)[keyof typeof APPOINTMENT_PRIORITY];
+
+export const RECORD_TYPE = {
+  diagnosis: "diagnosis",
+  lab_result: "lab_result",
+  imaging: "imaging",
+  surgery: "surgery",
+  general: "general",
+} as const;
+export type RecordType = (typeof RECORD_TYPE)[keyof typeof RECORD_TYPE];
+
+export const PRESCRIPTION_STATUS = {
+  active: "active",
+  expired: "expired",
+  cancelled: "cancelled",
+} as const;
+export type PrescriptionStatus = (typeof PRESCRIPTION_STATUS)[keyof typeof PRESCRIPTION_STATUS];
+
+export const FOLLOW_UP_STATUS = {
+  pending: "pending",
+  completed: "completed",
+  missed: "missed",
+  cancelled: "cancelled",
+} as const;
+export type FollowUpStatus = (typeof FOLLOW_UP_STATUS)[keyof typeof FOLLOW_UP_STATUS];
+
+export const REFERRAL_STATUS = {
+  pending: "pending",
+  accepted: "accepted",
+  completed: "completed",
+  rejected: "rejected",
+} as const;
+export type ReferralStatus = (typeof REFERRAL_STATUS)[keyof typeof REFERRAL_STATUS];
+
+export const INTERACTION_TYPE = {
+  visit: "visit",
+  call: "call",
+  sms: "sms",
+  email: "email",
+  reminder: "reminder",
+  prescription: "prescription",
+  feedback: "feedback",
+  billing: "billing",
+  referral: "referral",
+} as const;
+export type InteractionType = (typeof INTERACTION_TYPE)[keyof typeof INTERACTION_TYPE];
+
+export const NOTIFICATION_CHANNEL = {
+  email: "email",
+  sms: "sms",
+  in_app: "in_app",
+} as const;
+export type NotificationChannel = (typeof NOTIFICATION_CHANNEL)[keyof typeof NOTIFICATION_CHANNEL];
+
+export const NOTIFICATION_TYPE = {
+  appointment_confirmation: "appointment_confirmation",
+  appointment_reminder: "appointment_reminder",
+  prescription_issued: "prescription_issued",
+  follow_up_reminder: "follow_up_reminder",
+  billing_alert: "billing_alert",
+  general: "general",
+} as const;
+export type NotificationType = (typeof NOTIFICATION_TYPE)[keyof typeof NOTIFICATION_TYPE];
+
+export const NOTIFICATION_STATUS = {
+  pending: "pending",
+  sent: "sent",
+  failed: "failed",
+} as const;
+export type NotificationStatus = (typeof NOTIFICATION_STATUS)[keyof typeof NOTIFICATION_STATUS];
+
+export const COMPLAINT_STATUS = {
+  none: "none",
+  open: "open",
+  resolved: "resolved",
+} as const;
+export type ComplaintStatus = (typeof COMPLAINT_STATUS)[keyof typeof COMPLAINT_STATUS];
+
+export const BILL_STATUS = {
+  pending: "pending",
+  partial: "partial",
+  paid: "paid",
+  overdue: "overdue",
+} as const;
+export type BillStatus = (typeof BILL_STATUS)[keyof typeof BILL_STATUS];
+
+export const PAYMENT_METHOD = {
+  cash: "cash",
+  card: "card",
+  upi: "upi",
+  insurance: "insurance",
+  other: "other",
+} as const;
+export type PaymentMethod = (typeof PAYMENT_METHOD)[keyof typeof PAYMENT_METHOD];
+
+export const AUDIT_ACTION = {
+  INSERT: "INSERT",
+  UPDATE: "UPDATE",
+  DELETE: "DELETE",
+} as const;
+export type AuditAction = (typeof AUDIT_ACTION)[keyof typeof AUDIT_ACTION];
+
+export const BLOOD_GROUP = {
+  "A+": "A+",
+  "A-": "A-",
+  "B+": "B+",
+  "B-": "B-",
+  "AB+": "AB+",
+  "AB-": "AB-",
+  "O+": "O+",
+  "O-": "O-",
+} as const;
+export type BloodGroup = (typeof BLOOD_GROUP)[keyof typeof BLOOD_GROUP];
+
+// ---------------------------------------------------------------------------
+// SMS Message Templates (for MSG91)
+// Each function returns a plain-text string ready to send via the MSG91 API.
+// ---------------------------------------------------------------------------
+
+export const SMS_TEMPLATES = {
+  /**
+   * Sent when an appointment is booked/confirmed.
+   * REQ-NOT-1, REQ-NOT-2
+   */
+  appointment_confirmation: (
+    patientName: string,
+    doctorName: string,
+    date: string,
+    time: string
+  ): string =>
+    `Hi ${patientName}, your appointment with ${doctorName} is confirmed on ${date} at ${time}. Please arrive 10 minutes early. - MediCRM`,
+
+  /**
+   * Sent 24 hours before the appointment.
+   * REQ-FOL-6
+   */
+  appointment_reminder: (
+    patientName: string,
+    doctorName: string,
+    date: string,
+    time: string
+  ): string =>
+    `Hi ${patientName}, reminder: your appointment with ${doctorName} is tomorrow, ${date} at ${time}. Reply CANCEL to cancel. - MediCRM`,
+
+  /**
+   * Sent when a doctor issues a new prescription.
+   * REQ-NOT-2
+   */
+  prescription_issued: (patientName: string, doctorName: string): string =>
+    `Hi ${patientName}, Dr. ${doctorName} has issued a new prescription for you. Log in to MediCRM to view and download it. - MediCRM`,
+
+  /**
+   * Sent the day before a scheduled follow-up.
+   * REQ-FOL-5
+   */
+  follow_up_reminder: (
+    patientName: string,
+    doctorName: string,
+    date: string
+  ): string =>
+    `Hi ${patientName}, this is a reminder for your follow-up with ${doctorName} on ${date}. Please contact us if you need to reschedule. - MediCRM`,
+
+  /**
+   * Sent when a bill is created or a payment is due.
+   * REQ-NOT-2
+   */
+  billing_alert: (
+    patientName: string,
+    amount: string,
+    dueDate: string
+  ): string =>
+    `Hi ${patientName}, you have an outstanding balance of ${amount} due by ${dueDate}. Log in to MediCRM to view your invoice and make a payment. - MediCRM`,
+
+  /**
+   * Generic SMS for any other notification type.
+   * REQ-NOT-2
+   */
+  general: (message: string): string => `${message} - MediCRM`,
+} as const;
+
+// ---------------------------------------------------------------------------
+// App-wide Config Values
+// ---------------------------------------------------------------------------
+
+/** Display name of the application. */
+export const APP_NAME = "MediCRM" as const;
+
+/** Public base URL — falls back to localhost for local development. */
+export const APP_URL =
+  process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
+
+/**
+ * Header name used to authenticate cron job requests.
+ * REQ-SEC-5
+ */
+export const CRON_SECRET_HEADER = "x-cron-secret" as const;
+
+/** Maximum allowed file upload size in megabytes. REQ-SEC-6 */
+export const MAX_FILE_SIZE_MB = 10 as const;
+
+/**
+ * Permitted MIME types for file uploads (medical records, etc.).
+ * REQ-SEC-6
+ */
+export const ALLOWED_FILE_TYPES = [
+  "application/pdf",
+  "image/jpeg",
+  "image/png",
+  "image/webp",
+] as const;
+export type AllowedFileType = (typeof ALLOWED_FILE_TYPES)[number];
+
+/** Default appointment slot length in minutes. */
+export const SLOT_DURATION_DEFAULT = 20 as const;
+
+/** Default buffer between consecutive appointment slots in minutes. */
+export const BUFFER_MINUTES_DEFAULT = 5 as const;
+
+/** Default maximum number of emergency slots per doctor per day. */
+export const MAX_EMERGENCY_SLOTS_DEFAULT = 2 as const;
+
+/**
+ * Number of days without a visit after which a patient is considered
+ * at churn risk (used in the analytics page).
+ */
+export const CHURN_RISK_DAYS = 90 as const;
+
+/** Maximum number of notifications to process in a single batch. */
+export const NOTIFICATION_BATCH_SIZE = 50 as const;
+
+/**
+ * Supabase Realtime table subscriptions used across the app.
+ * REQ-DSH-5, REQ-NOT-7
+ */
+export const REALTIME_TABLES = [
+  "appointments",
+  "notifications",
+  "interactions",
+] as const;
+export type RealtimeTable = (typeof REALTIME_TABLES)[number];
+
+// ---------------------------------------------------------------------------
+// Design System Tokens
+// Twilight Blossom palette — for use in non-Tailwind contexts (e.g. react-pdf)
+// These values must stay in sync with the CSS variables in globals.css.
+// ---------------------------------------------------------------------------
+
+export const COLORS = {
+  /** #030029 — deep-night (primary background) */
+  deepNight: "#030029",
+  /** #162147 — navy (cards, sidebar) */
+  navy: "#162147",
+  /** #F3F4D7 — cream (primary text on dark) */
+  cream: "#F3F4D7",
+  /** #E09E80 — peach (accents, CTAs) */
+  peach: "#E09E80",
+  /** #C76668 — rose (destructive, alerts, overdue) */
+  rose: "#C76668",
+} as const;
+export type ColorToken = keyof typeof COLORS;
+
+// ---------------------------------------------------------------------------
+// Route Constants
+// Used by middleware for role-based redirects.
+// REQ-AUTH-4
+// ---------------------------------------------------------------------------
+
+export const ROLE_DASHBOARD_ROUTES: Record<UserRole, string> = {
+  admin: "/dashboard/admin",
+  doctor: "/dashboard/doctor",
+  receptionist: "/dashboard/receptionist",
+  patient: "/dashboard/patient",
+} as const;
+FILE: lib/supabase/server.ts
+import { createServerClient } from '@supabase/ssr'
+import { createClient } from '@supabase/supabase-js'
+import { cookies } from 'next/headers'
+import type { Database } from '@/types/database.types'
+
+/**
+ * Cookie-based Supabase client for Server Components and Route Handlers.
+ *
+ * Must be a factory function (not a singleton) because each request has its
+ * own cookie store. Reads and writes cookies so that session tokens are
+ * refreshed transparently on the server.
+ *
+ * Usage:
+ *   const supabase = await createSupabaseServerClient()
+ */
+export async function createSupabaseServerClient() {
+  const cookieStore = await cookies()
+
+  return createServerClient<Database>(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+    {
+      cookies: {
+        getAll() {
+          return cookieStore.getAll()
+        },
+        setAll(cookiesToSet) {
+          try {
+            cookiesToSet.forEach(({ name, value, options }) => {
+              cookieStore.set(name, value, options)
+            })
+          } catch {
+            // setAll is called from Server Components where cookies cannot be
+            // mutated. The middleware handles session refresh in that case.
+          }
+        },
+      },
+    }
+  )
+}
+
+/**
+ * Service-role Supabase client for privileged server-side operations.
+ *
+ * Bypasses Row-Level Security — use ONLY in API routes and server-side code.
+ * NEVER import this in Client Components or expose it to the browser.
+ *
+ * REQ-SEC-4: The service role key is server-side only.
+ *
+ * Usage:
+ *   const adminClient = createServiceRoleClient()
+ */
+export function createServiceRoleClient() {
+  return createClient<Database>(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.SUPABASE_SERVICE_ROLE_KEY!,
+    {
+      auth: {
+        // Disable auto-refresh and session persistence — this client is
+        // ephemeral and used only for admin operations within a single request.
+        autoRefreshToken: false,
+        persistSession: false,
+      },
+    }
+  )
+}
+FILE: lib/supabase/client.ts
+import { createBrowserClient } from '@supabase/ssr'
+import type { Database } from '@/types/database.types'
+
+/**
+ * Browser Supabase client — singleton.
+ *
+ * Using a module-level singleton avoids creating multiple GoTrue instances
+ * (which would cause duplicate auth listeners and session conflicts).
+ * Safe to import in any Client Component.
+ */
+export const supabase = createBrowserClient<Database>(
+  process.env.NEXT_PUBLIC_SUPABASE_URL!,
+  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+)
+FILE: lib/utils.ts
+import { clsx, type ClassValue } from "clsx"
+import { twMerge } from "tailwind-merge"
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs))
+}
+FILE: types/index.ts
+/**
+ * types/index.ts
+ *
+ * App-level TypeScript type aliases and interfaces for MediCRM.
+ *
+ * This file provides convenient standalone interfaces that mirror the database
+ * schema. Once `types/database.types.ts` is generated by the Supabase CLI
+ * (task 2.21), these can be updated to reference
+ * `Database['public']['Tables']['...']['Row']` directly.
+ *
+ * Sections:
+ *  1. Enum types
+ *  2. Core entity interfaces
+ *  3. Composite / joined types
+ *  4. API request / response types
+ *  5. UI helper types
+ */
+
+import type React from 'react'
+
+// ─────────────────────────────────────────────────────────────────────────────
+// 1. Enum Types
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** Matches the `user_role` database ENUM */
+export type UserRole = 'admin' | 'doctor' | 'receptionist' | 'patient'
+
+/** Matches the `gender_enum` database ENUM */
+export type GenderEnum = 'male' | 'female' | 'other'
+
+/** Matches the `patient_status` database ENUM */
+export type PatientStatus = 'active' | 'inactive' | 'deceased'
+
+/** Matches the `appointment_type` database ENUM */
+export type AppointmentType = 'scheduled' | 'walk_in' | 'emergency' | 'follow_up'
+
+/** Matches the `appointment_status` database ENUM */
+export type AppointmentStatus = 'pending' | 'confirmed' | 'completed' | 'cancelled' | 'no_show'
+
+/** Matches the `appointment_priority` database ENUM */
+export type AppointmentPriority = 'normal' | 'urgent' | 'critical'
+
+/** Matches the `record_type_enum` database ENUM */
+export type RecordTypeEnum = 'diagnosis' | 'lab_result' | 'imaging' | 'surgery' | 'general'
+
+/** Matches the `prescription_status` database ENUM */
+export type PrescriptionStatus = 'active' | 'expired' | 'cancelled'
+
+/** Matches the `follow_up_status` database ENUM */
+export type FollowUpStatus = 'pending' | 'completed' | 'missed' | 'cancelled'
+
+/** Matches the `referral_status` database ENUM */
+export type ReferralStatus = 'pending' | 'accepted' | 'completed' | 'rejected'
+
+/** Matches the `interaction_type` database ENUM */
+export type InteractionType =
+  | 'visit'
+  | 'call'
+  | 'sms'
+  | 'email'
+  | 'reminder'
+  | 'prescription'
+  | 'feedback'
+  | 'billing'
+  | 'referral'
+
+/** Matches the `notification_channel` database ENUM */
+export type NotificationChannel = 'email' | 'sms' | 'in_app'
+
+/** Matches the `notification_type` database ENUM */
+export type NotificationType =
+  | 'appointment_confirmation'
+  | 'appointment_reminder'
+  | 'prescription_issued'
+  | 'follow_up_reminder'
+  | 'billing_alert'
+  | 'general'
+
+/** Matches the `notification_status` database ENUM */
+export type NotificationStatus = 'pending' | 'sent' | 'failed'
+
+/** Matches the `complaint_status` database ENUM */
+export type ComplaintStatus = 'none' | 'open' | 'resolved'
+
+/** Matches the `bill_status` database ENUM */
+export type BillStatus = 'pending' | 'partial' | 'paid' | 'overdue'
+
+/** Matches the `payment_method` database ENUM */
+export type PaymentMethod = 'cash' | 'card' | 'upi' | 'insurance' | 'other'
+
+/** Matches the `audit_action` database ENUM */
+export type AuditAction = 'INSERT' | 'UPDATE' | 'DELETE'
+
+// ─────────────────────────────────────────────────────────────────────────────
+// 2. Core Entity Interfaces
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Mirrors the `profiles` table.
+ * The `id` is the same UUID as `auth.users.id`.
+ */
+export interface Profile {
+  id: string
+  full_name: string
+  email: string
+  /** Optional — not all users provide a phone number */
+  phone: string | null
+  role: UserRole
+  avatar_url: string | null
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `patients` table.
+ * Linked to a `Profile` via `profile_id`.
+ */
+export interface Patient {
+  id: string
+  profile_id: string
+  /** ISO date string (YYYY-MM-DD) */
+  date_of_birth: string | null
+  gender: GenderEnum | null
+  address: string | null
+  occupation: string | null
+  /** ISO date string (YYYY-MM-DD) */
+  registration_date: string
+  status: PatientStatus
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `emergency_profiles` table.
+ * One-to-one with `patients`.
+ */
+export interface EmergencyProfile {
+  id: string
+  patient_id: string
+  /** e.g. "A+", "O-" */
+  blood_group: string | null
+  /** Array of allergy strings, e.g. ["Penicillin", "Latex"] */
+  allergies: string[]
+  /** Array of critical condition strings */
+  critical_conditions: string[]
+  emergency_contact_name: string | null
+  emergency_contact_phone: string | null
+  emergency_contact_relation: string | null
+  /** ISO 8601 timestamp string */
+  updated_at: string
+}
+
+/**
+ * Mirrors the `doctors` table.
+ * Linked to a `Profile` via `profile_id`.
+ */
+export interface Doctor {
+  id: string
+  profile_id: string
+  specialization: string
+  qualification: string | null
+  experience_years: number
+  /** Stored as numeric(10,2) in DB; represented as number here */
+  consultation_fee: number
+  bio: string | null
+  is_active: boolean
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `doctor_schedules` table.
+ * One schedule row per doctor per day of week.
+ */
+export interface DoctorSchedule {
+  id: string
+  doctor_id: string
+  /** 0 = Sunday, 6 = Saturday */
+  day_of_week: number
+  /** HH:MM:SS time string */
+  start_time: string
+  /** HH:MM:SS time string */
+  end_time: string
+  slot_duration_minutes: number
+  buffer_minutes: number
+  max_emergency_slots: number
+  is_active: boolean
+}
+
+/**
+ * Mirrors the `appointments` table.
+ */
+export interface Appointment {
+  id: string
+  patient_id: string
+  doctor_id: string
+  /** ISO 8601 timestamp string */
+  scheduled_at: string
+  /** ISO 8601 timestamp string */
+  end_at: string
+  type: AppointmentType
+  status: AppointmentStatus
+  priority: AppointmentPriority
+  reason: string | null
+  notes: string | null
+  /** Profile ID of the user who created the appointment */
+  created_by: string
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `medical_records` table.
+ */
+export interface MedicalRecord {
+  id: string
+  patient_id: string
+  doctor_id: string
+  appointment_id: string | null
+  record_type: RecordTypeEnum
+  title: string
+  description: string | null
+  /** Supabase Storage path */
+  file_url: string | null
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `prescriptions` table.
+ */
+export interface Prescription {
+  id: string
+  patient_id: string
+  doctor_id: string
+  appointment_id: string | null
+  diagnosis: string
+  notes: string | null
+  /** ISO date string (YYYY-MM-DD) */
+  valid_until: string | null
+  status: PrescriptionStatus
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `prescription_items` table.
+ * Child rows of a `Prescription`.
+ */
+export interface PrescriptionItem {
+  id: string
+  prescription_id: string
+  medicine_name: string
+  dosage: string
+  frequency: string
+  duration: string
+  instructions: string | null
+}
+
+/**
+ * Mirrors the `follow_ups` table.
+ */
+export interface FollowUp {
+  id: string
+  patient_id: string
+  doctor_id: string
+  appointment_id: string | null
+  /** ISO date string (YYYY-MM-DD) */
+  scheduled_date: string
+  reason: string | null
+  status: FollowUpStatus
+  reminder_sent: boolean
+  /** Profile ID of the user who created the follow-up */
+  created_by: string
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `referrals` table.
+ */
+export interface Referral {
+  id: string
+  patient_id: string
+  referring_doctor_id: string
+  referred_to_doctor_id: string
+  reason: string
+  notes: string | null
+  status: ReferralStatus
+  /** ISO 8601 timestamp string */
+  referred_at: string
+  /** ISO 8601 timestamp string — null until resolved */
+  resolved_at: string | null
+}
+
+/**
+ * Mirrors the `interactions` table.
+ * Chronological event log for a patient.
+ */
+export interface Interaction {
+  id: string
+  patient_id: string
+  type: InteractionType
+  title: string
+  description: string | null
+  /** Profile ID of the user or system that triggered the interaction */
+  triggered_by: string | null
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `notifications` table.
+ */
+export interface Notification {
+  id: string
+  patient_id: string
+  channel: NotificationChannel
+  type: NotificationType
+  subject: string | null
+  body: string | null
+  status: NotificationStatus
+  /** ISO 8601 timestamp string — null if not yet sent */
+  sent_at: string | null
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `feedback` table.
+ * One feedback row per appointment (UNIQUE constraint on appointment_id).
+ */
+export interface Feedback {
+  id: string
+  patient_id: string
+  doctor_id: string
+  appointment_id: string
+  /** Integer 1–5 */
+  rating: number
+  comment: string | null
+  complaint: string | null
+  complaint_status: ComplaintStatus
+  /** Profile ID of the admin assigned to handle the complaint */
+  complaint_assigned_to: string | null
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `bills` table.
+ */
+export interface Bill {
+  id: string
+  patient_id: string
+  appointment_id: string | null
+  /** Stored as numeric(10,2) */
+  total_amount: number
+  /** Stored as numeric(10,2) */
+  paid_amount: number
+  status: BillStatus
+  /** ISO date string (YYYY-MM-DD) */
+  due_date: string
+  notes: string | null
+  /** ISO 8601 timestamp string */
+  created_at: string
+}
+
+/**
+ * Mirrors the `bill_items` table.
+ * The `total` column is GENERATED ALWAYS AS (quantity * unit_price) STORED.
+ */
+export interface BillItem {
+  id: string
+  bill_id: string
+  description: string
+  quantity: number
+  /** Stored as numeric(10,2) */
+  unit_price: number
+  /** Computed column: quantity × unit_price */
+  total: number
+}
+
+/**
+ * Mirrors the `payments` table.
+ */
+export interface Payment {
+  id: string
+  bill_id: string
+  patient_id: string
+  /** Stored as numeric(10,2) */
+  amount: number
+  method: PaymentMethod
+  reference_number: string | null
+  /** ISO 8601 timestamp string */
+  paid_at: string
+  /** Profile ID of the staff member who recorded the payment */
+  recorded_by: string
+}
+
+/**
+ * Mirrors the `audit_logs` table.
+ * Written exclusively by the SECURITY DEFINER trigger — never via app layer.
+ */
+export interface AuditLog {
+  id: string
+  table_name: string
+  record_id: string
+  action: AuditAction
+  /** Full row snapshot before the change (null for INSERT) */
+  old_data: Record<string, unknown> | null
+  /** Full row snapshot after the change (null for DELETE) */
+  new_data: Record<string, unknown> | null
+  /** Profile ID of the user who performed the action */
+  performed_by: string | null
+  /** ISO 8601 timestamp string */
+  performed_at: string
+  ip_address: string | null
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// 3. Composite / Joined Types
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** Patient row with its associated Profile eagerly loaded */
+export type PatientWithProfile = Patient & {
+  profile: Profile
+}
+
+/**
+ * Return shape of the `get_patient_full_profile(patient_uuid)` RPC.
+ * Used on the patient profile page to avoid N+1 queries.
+ */
+export interface PatientFullProfile {
+  patient: Patient
+  profile: Profile
+  /** May be null if the emergency profile has not been created yet */
+  emergency: EmergencyProfile | null
+  /** The most recent appointment for this patient, or null */
+  latest_appointment: Appointment | null
+  /** All follow-ups with status = 'pending' */
+  open_follow_ups: FollowUp[] | null
+  /** Sum of (total_amount - paid_amount) for all non-paid bills */
+  outstanding_balance: number
+}
+
+/** Doctor row with its associated Profile eagerly loaded */
+export type DoctorWithProfile = Doctor & {
+  profile: Profile
+}
+
+/** Appointment with patient and doctor details eagerly loaded */
+export type AppointmentWithDetails = Appointment & {
+  patient: PatientWithProfile
+  doctor: DoctorWithProfile
+}
+
+/** Prescription with its medicine items eagerly loaded */
+export type PrescriptionWithItems = Prescription & {
+  items: PrescriptionItem[]
+}
+
+/** Bill with its line items and payment history eagerly loaded */
+export type BillWithItems = Bill & {
+  items: BillItem[]
+  payments: Payment[]
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// 4. API Request / Response Types
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** POST /api/admin/create-user — request body */
+export interface CreateUserRequest {
+  full_name: string
+  email: string
+  phone?: string
+  role: UserRole
+  /** Temporary password set by the admin */
+  password: string
+}
+
+/** POST /api/admin/create-user — success response */
+export interface CreateUserResponse {
+  user: {
+    id: string
+    email: string
+  }
+  profile: Profile
+}
+
+/** POST /api/appointments — request body */
+export interface CreateAppointmentRequest {
+  patient_id: string
+  doctor_id: string
+  /** ISO 8601 timestamp string */
+  scheduled_at: string
+  /** ISO 8601 timestamp string */
+  end_at: string
+  type: AppointmentType
+  priority: AppointmentPriority
+  reason?: string
+  notes?: string
+}
+
+/** Individual medicine item when creating a prescription */
+export interface PrescriptionItemInput {
+  medicine_name: string
+  dosage: string
+  frequency: string
+  duration: string
+  instructions?: string
+}
+
+/** POST /api/prescriptions — request body */
+export interface CreatePrescriptionRequest {
+  patient_id: string
+  appointment_id?: string
+  diagnosis: string
+  notes?: string
+  /** ISO date string (YYYY-MM-DD) */
+  valid_until?: string
+  items: PrescriptionItemInput[]
+}
+
+/** Individual line item when creating a bill */
+export interface BillItemInput {
+  description: string
+  quantity: number
+  unit_price: number
+}
+
+/** POST /api/billing — request body */
+export interface CreateBillRequest {
+  patient_id: string
+  appointment_id?: string
+  items: BillItemInput[]
+  /** ISO date string (YYYY-MM-DD) */
+  due_date: string
+  notes?: string
+}
+
+/** POST /api/payments — request body */
+export interface RecordPaymentRequest {
+  bill_id: string
+  patient_id: string
+  amount: number
+  method: PaymentMethod
+  reference_number?: string
+}
+
+/**
+ * Payload passed to `notifyPatient()` in lib/notifications.ts.
+ * `data` carries template-specific variables (e.g. appointment date, amount).
+ */
+export interface NotifyPatientRequest {
+  patient_id: string
+  type: NotificationType
+  data?: Record<string, unknown>
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// 5. UI Helper Types
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** A single item in a role-aware sidebar navigation */
+export interface NavItem {
+  label: string
+  href: string
+  /** Optional Lucide / Heroicons component */
+  icon?: React.ComponentType<{ className?: string }>
+}
+
+/**
+ * Column definition for the generic `DataTable` component.
+ * `render` receives the cell value and the full row for custom rendering.
+ */
+export interface TableColumn<T> {
+  key: keyof T
+  label: string
+  sortable?: boolean
+  render?: (value: T[keyof T], row: T) => React.ReactNode
+}
+
+/** A single option in a filter dropdown or select */
+export interface FilterOption {
+  label: string
+  value: string
+}
+
+/** A bookable time slot returned by `getDoctorAvailableSlots()` */
+export interface TimeSlot {
+  /** HH:MM formatted time string */
+  time: string
+  available: boolean
+}
+
+/** A KPI card displayed on dashboard pages */
+export interface DashboardStat {
+  label: string
+  value: string | number
+  /**
+   * Percentage change vs. previous period.
+   * Positive = improvement, negative = decline.
+   */
+  trend?: number
+  /** Human-readable label for the trend, e.g. "vs last month" */
+  trendLabel?: string
+}
+FILE: types/database.types.ts
+export type Database = {}
