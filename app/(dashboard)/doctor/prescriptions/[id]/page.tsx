@@ -9,12 +9,6 @@ import { Card } from '@/components/ui/card'
 import { supabase } from '@/lib/supabase/client'
 import { cn } from '@/lib/utils'
 
-const STATUS_STYLE: Record<string, string> = {
-  active:    'bg-primary/10 text-primary border-primary/20',
-  expired:   'bg-muted text-muted-foreground border-border',
-  cancelled: 'bg-destructive/10 text-destructive border-destructive/20',
-}
-
 export default function PrescriptionDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = React.use(params)
   const [prescription, setPrescription] = useState<any | null>(null)
@@ -41,7 +35,7 @@ export default function PrescriptionDetailPage({ params }: { params: Promise<{ i
   return (
     <div className="max-w-3xl mx-auto space-y-6">
       {/* Back */}
-      <Link href="/dashboard/doctor/prescriptions" className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground">
+      <Link href="/doctor/prescriptions" className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground">
         <ArrowLeft className="h-4 w-4" />Back to Prescriptions
       </Link>
 
@@ -112,4 +106,10 @@ export default function PrescriptionDetailPage({ params }: { params: Promise<{ i
       )}
     </div>
   )
+}
+
+const STATUS_STYLE: Record<string, string> = {
+  active:    'bg-primary/10 text-primary border-primary/20',
+  expired:   'bg-muted text-muted-foreground border-border',
+  cancelled: 'bg-destructive/10 text-destructive border-destructive/20',
 }

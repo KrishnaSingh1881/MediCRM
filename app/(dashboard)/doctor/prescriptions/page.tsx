@@ -51,7 +51,7 @@ const COLUMNS: TableColumn<any>[] = [
     label: 'Actions',
     render: (v) => (
       <div className="flex items-center gap-2">
-        <Link href={`/dashboard/doctor/prescriptions/${v}`} className="text-xs text-primary underline underline-offset-2">
+        <Link href={`/doctor/prescriptions/${v}`} className="text-xs text-primary underline underline-offset-2">
           View
         </Link>
         <a href={`/api/prescriptions/${v}/pdf`} target="_blank" rel="noopener noreferrer"
@@ -98,7 +98,7 @@ export default function DoctorPrescriptionsPage() {
           <p className="text-sm text-muted-foreground mt-1">{rows.length} prescriptions issued</p>
         </div>
         <Button asChild>
-          <Link href="/dashboard/doctor/prescriptions/new" className="gap-2">
+          <Link href="/doctor/prescriptions/new" className="gap-2">
             <Plus className="h-4 w-4" />New Prescription
           </Link>
         </Button>

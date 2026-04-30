@@ -16,7 +16,7 @@ export function AmbientBackground() {
     <>
       {/* ── Twilight Blossom fixed ambient background ────────────────────── */}
       <div className="fixed inset-0 -z-10 bg-gradient-to-br from-[#0b0f1a] via-[#0d1424] to-[#0f0b1e]" />
-      <div className="fixed inset-0 -z-10 opacity-[0.07] pointer-events-none select-none">
+      <div className="fixed inset-0 -z-10 opacity-[0.15] pointer-events-none select-none">
         <BackgroundPaths title="" />
       </div>
     </>

@@ -52,7 +52,7 @@ export default function AdminDoctorsPage() {
             <DoctorCard
               key={doctor.id}
               doctor={doctor}
-              profileBasePath="/dashboard/admin/doctors"
+              profileBasePath="/admin/doctors"
             />
           ))}
         </div>
