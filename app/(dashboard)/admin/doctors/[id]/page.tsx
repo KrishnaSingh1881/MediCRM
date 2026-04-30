@@ -25,8 +25,8 @@ const DAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
 // Page
 // ─────────────────────────────────────────────────────────────────────────────
 
-export default function AdminDoctorProfilePage({ params }: { params: { id: string } }) {
-  const doctorId = params.id
+export default function AdminDoctorProfilePage({ params }: { params: Promise<{ id: string }> }) {
+  const { id: doctorId } = React.use(params)
   const [doctor, setDoctor] = useState<DoctorWithProfile | null>(null)
   const [schedules, setSchedules] = useState<any[]>([])
   const [appointments, setAppointments] = useState<Appointment[]>([])

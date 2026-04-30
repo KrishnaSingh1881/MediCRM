@@ -1,5 +1,6 @@
 import PatientProfilePage from '@/components/modules/patients/PatientProfilePage'
 
-export default function DoctorPatientProfilePage({ params }: { params: { id: string } }) {
-  return <PatientProfilePage patientId={params.id} />
+export default async function DoctorPatientProfilePage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+  return <PatientProfilePage patientId={id} />
 }

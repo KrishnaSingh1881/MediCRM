@@ -15,8 +15,8 @@ const STATUS_STYLE: Record<string, string> = {
   cancelled: 'bg-destructive/10 text-destructive border-destructive/20',
 }
 
-export default function PrescriptionDetailPage({ params }: { params: { id: string } }) {
-  const { id } = params
+export default function PrescriptionDetailPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = React.use(params)
   const [prescription, setPrescription] = useState<any | null>(null)
   const [items, setItems] = useState<any[]>([])
   const [loading, setLoading] = useState(true)

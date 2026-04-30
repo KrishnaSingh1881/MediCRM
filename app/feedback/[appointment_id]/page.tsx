@@ -14,10 +14,10 @@ const supabaseAdmin = createClient(
   { auth: { persistSession: false } }
 )
 
-interface Props { params: { appointment_id: string } }
+interface Props { params: Promise<{ appointment_id: string }> }
 
 export default async function FeedbackPage({ params }: Props) {
-  const { appointment_id } = params
+  const { appointment_id } = await params
 
   // Fetch appointment details (service-role bypasses auth)
   const { data: appointment } = await supabaseAdmin

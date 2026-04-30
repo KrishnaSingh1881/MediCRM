@@ -2,7 +2,9 @@
 
 import React, { useState, useEffect } from 'react'
 import { format } from 'date-fns'
-import { CalendarDays, Clock, User, AlertCircle } from 'lucide-react'
+import { CalendarDays, Clock, User, AlertCircle, Star } from 'lucide-react'
+import Link from 'next/link'
+import { Button } from '@/components/ui/button'
 import DataTable from '@/components/shared/DataTable'
 import { supabase } from '@/lib/supabase/client'
 import { useUser } from '@/hooks/useUser'
@@ -91,6 +93,20 @@ const COLUMNS: TableColumn<any>[] = [
       </span>
     ),
   },
+  {
+    key: 'id',
+    label: '',
+    render: (_, row) => {
+      if (row.status !== 'completed') return null
+      return (
+        <Button asChild size="sm" variant="ghost" className="text-xs h-8 gap-1.5 text-primary hover:text-primary hover:bg-primary/10">
+          <Link href={`/feedback/${row.id}`}>
+            <Star className="h-3 w-3" /> Rate Visit
+          </Link>
+        </Button>
+      )
+    }
+  }
 ]
 
 export default function PatientAppointmentsPage() {
